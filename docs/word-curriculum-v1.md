@@ -293,5 +293,14 @@ Notation: `word → inflections` shows the W0 family collapse (taught as one ite
 | 10 | G34–G37 | M6 | French rulebook, silent letters, eponyms, hidden roots | ~50 |
 | 11 | G38–G40 | W0/L1/BOSS | family bundles, sorts, boss set | ~60 |
 
-Total ≈ 500 taught items (≈300 unique stems after W0 family collapse), each tagged
-with its trap_id, decoder strategy, and SRS schedule per the v50.32 lifecycle.
+### Exact totals (verified programmatically against the Wordlist master list)
+
+- **41 groups** (G0–G40)
+- **677 total taught word forms** (a form = one spelling the learner must produce,
+  including every inflection inside a W0 family bundle and both spellings of a homophone pair)
+- **623 unique word forms** — 54 forms deliberately recur across groups
+  (e.g., `separate` appears in G0 as a quick-win, G17 as a schwa lesson, and G38 as a family bundle)
+- Every form verified to exist in the jeremy-rifkin/Wordlist master list (308,472 words)
+
+Stage subtotals: G0 = 10 · G1–G5 = 58 · G6–G10 = 64 · G11–G13 = 36 · G14–G16 = 53 ·
+G17–G19 = 57 · G20–G25 = 117 · G26–G31 = 100 · G32–G33 = 42 · G34–G37 = 64 · G38–G40 = 76
