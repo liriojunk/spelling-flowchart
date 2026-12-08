@@ -237,6 +237,13 @@ Notation: `word → inflections` shows the W0 family collapse (taught as one ite
 
 ## STAGE 1 — Pillar A: Phonology (flow node: P1, route D4)
 
+### G0b. Alphabet & Letter-Sound Foundation (P1, taught from zero)
+- Node: P1 — the true starting point before any syllable work
+- Rule: every letter (and later, phonogram) is a sound picture; learn name + primary sound + formation
+- Words/letters: a-z single sounds first (m, s, t, a, p, n, c, d, o, g, i, l, h, f, b, r, u, e, k, w, j, v, y, z, q) → then first CVC words: cat, pin, mop, sun, bed, pig, dog, hat, cup, net, box, run
+- Method: Gillingham VAKT — trace, say, write each letter; then blend three sounds into the first words
+- Gate: all 26 single sounds + 12 CVC words written from dictation, 100% before G1
+
 ### G1. Closed vs Open Syllables (short vs long vowels)
 - Node: P1 (taught from zero) — syllable types
 - Rule: closed syllable = short vowel; open syllable = long vowel
@@ -511,14 +518,14 @@ Notation: `word → inflections` shows the W0 family collapse (taught as one ite
 
 ### Exact totals (verified programmatically against the Wordlist master list)
 
-- **41 groups** (G0–G40)
-- **677 total taught word forms** (a form = one spelling the learner must produce,
+- **42 groups** (G0, G0b, G1–G40)
+- **715 total taught items** (26 letter-sounds + 12 CVC seeds added by G0b; 677 word forms plus those), (a form = one spelling the learner must produce,
   including every inflection inside a W0 family bundle and both spellings of a homophone pair)
 - **623 unique word forms** — 54 forms deliberately recur across groups
   (e.g., `separate` appears in G0 as a quick-win, G17 as a schwa lesson, and G38 as a family bundle)
 - Every form verified to exist in the jeremy-rifkin/Wordlist master list (308,472 words)
 
-Stage subtotals: G0 = 10 · G1–G5 = 58 · G6–G10 = 64 · G11–G13 = 36 · G14–G16 = 53 ·
+Stage subtotals: G0b = 38 · G0 = 10 · G1–G5 = 58 · G6–G10 = 64 · G11–G13 = 36 · G14–G16 = 53 ·
 G17–G19 = 57 · G20–G25 = 117 · G26–G31 = 100 · G32–G33 = 42 · G34–G37 = 64 · G38–G40 = 76
 
 ---
