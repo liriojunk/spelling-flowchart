@@ -3,6 +3,12 @@
 This is the single unified source of truth: one continuous flow graph, the complete
 ordered word curriculum that feeds it, and the research canon every component is built on.
 
+**CORE ASSUMPTION (v50.33): the learner starts at a foundational level.** Spelling is
+taught from the ground up — letter sounds → phonograms → rules → morphology →
+etymology → transfer. The Phase 1A check-in records a baseline; it NEVER skips
+teaching. The only acceleration permitted is testing out of individual pillar lessons
+via a 100% cold, no-hints gate — the sequence itself is never re-ordered.
+
 **Contents**
 1. The Unified Single-Graph Flowchart (every phase, node, gate, and loop-back)
 2. The Loop-Back Guarantee (all 9 trip-up → send-back paths)
@@ -24,23 +30,22 @@ flowchart TD
 START(["START: Child opens the tool"]) --> MINDSET["MINDSET: Onboarding<br/>'You are a Word Detective.<br/>English is a system — you will learn to crack it.'"]
 MINDSET --> D0
 
-subgraph DIAGNOSTIC_FLOW ["PHASE 1A: Diagnostic Placement (Sub-Flow A Expanded)"]
-    D0([D0: Start Diagnostics]) --> D1["D1: Spell 20 inventory words<br/>(Words Their Way, audio-only, no hints)"]
-    D1 --> D2["D2: Score and classify every error"]
-    D2 --> D3{D3: Dominant error class?}
-    D3 -->|"letter_sounds_and_vowels"| D4["D4: Place at Pillar A (Stage 2-3)"]
-    D3 -->|"suffixes_doubling_syllable_seams"| D5["D5: Place at Pillar B (Stage 3-4)"]
-    D3 -->|"schwa_roots_origins_homophones"| D6["D6: Place at Pillar C/D (Stage 4-5)"]
-    D3 -->|"fewer_than_2_errors_total"| D7["D7: Place at Learning Hub"]
+subgraph DIAGNOSTIC_FLOW ["PHASE 1A: Baseline Check-In (GROUND-UP DEFAULT: no placement skip)"]
+    D0([D0: Baseline Check-In<br/>every learner starts at the very beginning]) --> D1["D1: Spell 20 inventory words<br/>(Words Their Way, audio-only, no hints)<br/>used as BASELINE DATA, never as a skip"]
+    D1 --> D2["D2: Score and classify every error<br/>(Treiman taxonomy: substitution / omission / reversal)"]
+    D2 --> D3{D3: Baseline profile recorded<br/>(strengths + gaps logged for later review)}
+    D3 -->|"ALL learners"| P1
+    D3 -->|"OPTIONAL fast-track:<br/>learner WANTS to test out of<br/>a pillar's first lessons"| TOUT{Test-Out Gate:<br/>100% cold on that pillar's<br/>gate set, no hints?}
+    TOUT -->|"yes: pillar lessons<br/>marked complete"| NEXT{Next pillar also<br/>tested out?}
+    TOUT -->|"no"| P1
+    NEXT -->|"yes"| QUICKWIN
+    NEXT -->|"no"| P1
 end
 
-D4 --> P1
-D5 --> P2
-D6 --> P3
-D7 --> HUB
+P1 --> P2 --> P3
 
-subgraph PILLARS ["PHASE 1B: Pillar Foundations & Quick-Win Repair"]
-    P1["P1: Pillar A — Phonology (Stage 2-3)<br/>44 sounds, 75 phonograms, vowels, syllable types"]
+subgraph PILLARS ["PHASE 1B: Pillar Foundations — taught from the ground up, in order"]
+    P1["P1: Pillar A — Phonology (taught from zero)<br/>letter sounds → 44 phonemes → 75 phonograms → vowels → syllable types"]
     P2["P2: Pillar B — Orthography (Stage 3-4)<br/>31 rules: Floss, CK, soft C/G, Drop-E, Y-to-I, 1-1-1"]
     P3["P3: Pillar C+D — Morphology & Etymology (Stage 4-5)<br/>prefixes, bases, suffixes, Latin roots, Greek forms"]
     P1 --> QUICKWIN["QUICKWIN: Defeat 10 high-frequency words<br/>(because, separate, definitely) w/ mnemonics"]
@@ -189,7 +194,7 @@ the gap — never forward past it, never to a dead end.
 | 3 | Spelling attempt wrong | Error Analysis → Remediation → W5 | Re-attempt same word, no hints |
 | 4 | Teach-back explanation wrong | RETEACH → W3 (re-analyze) | Re-explain the rule correctly |
 | 5 | Transfer probe failed | Error Analysis → Remediation → W5 | Master rule, pass a new probe |
-| 6 | 2 consecutive remediation failures | R9 → D0 (full re-diagnosis) | Fresh placement |
+| 6 | 2 consecutive remediation failures | R9 → D0 (re-baseline; sequence unchanged) | Re-run baseline, continue in order |
 | 7 | Boss level failed | B4 → matching Module → HUB | Re-master module, re-enter boss |
 | 8 | Mastery decay in review | L4 → L7 mini-lesson → ERRORS | Re-pass review to retire |
 | 9 | Imported word with untaught rule | IMPORT → W0 via teaching module | Learn the rule, run the loop |
@@ -203,7 +208,7 @@ the gap — never forward past it, never to a dead end.
 ## 3. Appendix A — Word Curriculum (feeds the flow nodes above)
 
 Teaching order = the order the learner meets words in the flow: G0 → QUICKWIN,
-G1–G5 → P1 (Pillar A), G6–G10 → P2 (Pillar B), G11–G13 → P3 (Pillars C/D),
+G1–G5 → P1 (Pillar A, taught from zero), G6–G10 → P2 (Pillar B), G11–G13 → P3 (Pillars C/D),
 G14–G16 → M1, G17–G19 → M2, G20–G25 → M3, G26–G31 → M4, G32–G33 → M5,
 G34–G37 → M6, G38–G40 → MGATE / W0 / L1 / BOSS.
 
@@ -233,13 +238,13 @@ Notation: `word → inflections` shows the W0 family collapse (taught as one ite
 ## STAGE 1 — Pillar A: Phonology (flow node: P1, route D4)
 
 ### G1. Closed vs Open Syllables (short vs long vowels)
-- Node: P1 — syllable types
+- Node: P1 (taught from zero) — syllable types
 - Rule: closed syllable = short vowel; open syllable = long vowel
 - Words: closed — rabbit, napkin, basket, sudden, magnet, kitten, hundred · open — tiger, robot, paper, music, hotel, zero, over
 - Gate: sort 12 new words by syllable type, ≥90%
 
 ### G2. Vowel Teams & Digraphs
-- Node: P1 — phonograms
+- Node: P1 — phonograms (built from single letter-sounds upward)
 - Rule: two letters, one sound (ai, ee, oa, ay, ea, ie)
 - Words: rain, train, teach, beach, boat, road, play, stay, piece, chief, shield, speed
 - Gate: hear-and-spell set, ≥90%
@@ -532,7 +537,7 @@ carries its research source and the specific methodology adopted from it.
 | Engine component | Source | Methodology adopted |
 |---|---|---|
 | Stage model (Emergent → Derivational Constancy) | Henderson (1990); Gentry (1982); Bear et al. (2019) | The 5 developmental stages gate every Pillar and module |
-| Diagnostic placement (D0–D7) | Bear et al. (2019), *Words Their Way* | Qualitative/Elementary Spelling Inventories; error-classification routing |
+| Diagnostic placement (D0–D7) | Bear et al. (2019), *Words Their Way* | Qualitative/Elementary Spelling Inventories; baseline profiling (ground-up default, no placement skip) |
 | Error taxonomy (illegal substitutions, omissions, reversals) | Treiman (1993), *Beginning to Spell* | Every misspelling classified by psycholinguistic type, not just "wrong" |
 | Invented-spelling tolerance (early stages) | Read (1986), *Children's Creative Spelling* | Early phonetic attempts are treated as data about the child's hypothesis, not failure |
 | Orthographic mapping loop (W1→W5→W11) | Ehri (2014), *Scientific Studies of Reading* 18(1) | Bond spelling + pronunciation + meaning in memory; mastery = bonded, not recalled |
@@ -558,7 +563,13 @@ carries its research source and the specific methodology adopted from it.
 
 ## 2. Phase-by-phase integration
 
-### PHASE 1 — Diagnostic & Pillar Foundations
+### PHASE 1 — Baseline Check-In & Pillar Foundations (GROUND-UP DEFAULT)
+
+- **The engine assumes zero prior spelling instruction.** Every learner enters at
+  Pillar A and progresses P1 → P2 — P3 → Modules in order.
+- The Phase 1A inventory is a **baseline, not a placement**: it records what the learner
+  already does well and where the gaps are, so Pillar lessons can spend less time on
+  strengths — but nothing is skipped without passing its cold gate.
 - **D1 inventory words** come from the *Words Their Way* Elementary Spelling Inventory tradition (Bear et al., 2019).
 - **D2/D3 error classification** uses Treiman's (1993) taxonomy — the same categories found
   in first-graders' spellings: legal/illegal substitutions, vowel omissions, reversals.
