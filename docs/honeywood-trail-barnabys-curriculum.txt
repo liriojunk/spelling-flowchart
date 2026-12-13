@@ -1,0 +1,2131 @@
+================================================================================
+HONEYWOOD TRAIL — BARNABY'S COMPLETE TEACHING CURRICULUM
+A teacher-presented, science-backed spelling program
+Starring: Barnaby the Bumble Bee, Hive Detective
+================================================================================
+
+"Buzz-buzz! Grab your detective wings. Every word is a case, and every sound
+is a clue. Follow the buzz!"  — Barnaby
+
+--------------------------------------------------------------------------------
+PART 1 — HOW TO USE THIS GUIDE (for the teacher)
+--------------------------------------------------------------------------------
+
+The Honeywood Trail is 41 doors, each opening onto one spelling pattern. A
+learner walks the doors in order and cannot open the next door until the
+current Gate is passed (a cold, no-hints challenge scored at 0.9 mastery —
+0.8 at the entry doors, 1.0 at the three Master doors).
+
+Every module in this guide has five fixed parts, in this order:
+
+  1. TERM BOARD      — Every new term defined on its own, one at a time, in
+                       child-safe language. Teach no term you have not defined.
+  2. BARNABY'S TEACH — A scripted mini-lesson written the way Barnaby presents
+                       it: warm, funny, concrete, one idea at a time. Read it
+                       aloud or paraphrase it; keep the cadence.
+  3. WAYS TO TEACH IT— 3 to 4 teaching methods per module. Each method mixes a
+                       native trail drill (hear / sort / loop / autopsy / etc.)
+                       with popular word-game mechanics (Wordle-style deduction,
+                       Bananagrams tiles, word ladders, Boggle hunts, Taboo,
+                       odd-one-out, matching games, Pictionary, Mad Libs cloze,
+                       story chaining). NO METHOD USES MORE THAN 10 QUESTIONS.
+  4. WATCH FOR       — The exact mistakes learners are statistically wired to
+                       make at this stage, and what each error tells you.
+  5. THE GATE        — The cold challenge that unlocks the next door.
+
+Timing per module (one sitting, 20–35 minutes):
+  Warm buzz (review 3 old words)  3 min
+  Term board                      3 min
+  Barnaby's Teach                 5 min
+  Ways to teach it (pick 2–3)    10–18 min
+  The Gate                        5 min
+
+Golden rules for the teacher:
+  * Define before you use. Every term gets its own moment.
+  * Errors are logic, not carelessness. A child who writes "SED" for "said"
+    is spelling exactly what they hear — that is a detective clue, not a
+    failure (Treiman, 1993; Read, 1986).
+  * Sound it out, then map it. Every word should be heard, spoken, built, and
+    written — never just copied.
+  * Explicit beats incidental. Formal, rule-based teaching beats pick-it-up-
+    as-you-go by a wide margin, and it lifts reading and writing too
+    (Graham & Santangelo, 2014).
+  * Stop at the gate. If the Gate is not passed, re-teach with a DIFFERENT
+    method before retrying — variety is the remediation.
+
+--------------------------------------------------------------------------------
+PART 2 — THE SCIENCE UNDER THE WINGS (why the trail works)
+--------------------------------------------------------------------------------
+
+  HEAR → MAP → MASTER is Ehri's orthographic mapping (Ehri, 2014): spellings
+  bond to sounds and meanings in memory only when the learner connects every
+  letter to a sound it represents. Every drill on the trail runs this loop.
+
+  Errors as logic: children pass through a phonological stage before
+  memorization (Treiman, 1993), inventing the writing system logically before
+  being taught it (Read, 1986). The WATCH FOR notes below come from these
+  studies.
+
+  Stages: the trail's three nodes map onto the developmental stages of
+  Henderson (1990), Gentry (1982, 2019), and Bear et al., Words Their Way
+  (2019):
+      P1 (Modules G0b–G5)  → Letter Name–Alphabetic / early Within Word
+      P2 (Modules G6–G10)  → Within Word Pattern
+      P3 (Modules G11–G13) → Syllables and Affixes (entry)
+      M1–M7 (G14–G39)      → Syllables and Affixes → Derivational Relations
+
+  The rulebook: the pattern rules populate from Eide's 75 phonograms and 31
+  rules (Uncovering the Logic of English, 2012), Bishop's ABCs and All Their
+  Tricks (1971), and Venezky's structural history of English spelling (1999).
+
+  Multisensory roots: trace-tap-say activities follow Gillingham & Stillman's
+  VAKT tradition (1997); the scripted scaffold of each Teach follows
+  Rippel's All About Spelling (2006–2016).
+
+  Morphology: Modules G11–G13 and M4–M5 follow Henry (2010), Rasinski et al.
+  (2013), and the morpheme-instruction evidence base of Bowers, Kirby &
+  Deacon (2010), with Structured Word Inquiry's stance (Bowers, 2012): there
+  are no irregular words, only uninvestigated ones.
+
+  The manifesto: explicit, linguistic spelling instruction is integral to
+  reading, not memorization (Joshi, Treiman, Carreker & Moats, 2008; Moats,
+  Speech to Print, 2020; "How Spelling Supports Reading," 2005/06).
+
+--------------------------------------------------------------------------------
+PART 3 — MEET BARNABY THE BUMBLE BEE
+--------------------------------------------------------------------------------
+
+Who he is: a round, fuzzy detective bee with a magnifying glass strapped to
+one wing. He lives in the Hive at the top of Honeywood Hill and spends his
+days solving word cases along the trail that winds from the Meadow (P1)
+through the Cloverfield (P2) and the Orchard (P3) up the Word Mountain (M1–M7)
+to the Great Hive itself (BOSS).
+
+Barnaby's voice rules (keep these in every lesson):
+  1. One term at a time. Define it, play with it, THEN move on.
+  2. Always a picture or an action for every rule. Barnaby never states a
+     rule without a bee-trick to remember it.
+  3. Praise the try, not just the hit: "Ooooh, that's LOGICAL buzzing!"
+  4. Frame every hard part as a case: "This word is trying to trick us. Let's
+     interrogate it."
+  5. Catchphrases, used sparingly:
+        "Buzz-buzz! Let's get buzzing!"
+        "Every sound is a clue!"
+        "Sound it out, spell it proud!"
+        "Case closed!"  (after a Gate is passed)
+        "That word is wearing a disguise!"  (homophones, silent letters)
+  6. Barnaby asks more than he tells: after every rule he asks, "Now YOU be
+     the detective — what's the clue here?"
+
+The world: learners earn honey drops for correct items (drop them in a honey
+jar — real jar, drawn jar, or tally). Full jars open Super Challenges. The
+four Interrogations asked of any mystery word, all the way up the trail:
+  (1) What does it MEAN?   (2) Where is it FROM?
+  (3) Clap its SYLLABLES.  (4) Say it in a SENTENCE. — then spell it cold.
+
+--------------------------------------------------------------------------------
+PART 4 — THE METHOD BANK (Barnaby's detective kit)
+--------------------------------------------------------------------------------
+
+Native trail drills:
+  HEAR   — listen and spell the whole word.
+  SORT   — sort words into pattern buckets.
+  LOOP   — multi-step detective loop on word families.
+  AUTOPSY— open a word into its meaningful parts.
+  MATRIX — build new words from roots + affixes on a word matrix.
+  SHIFT  — hear the everyday pronunciation, spell the formal one.
+  SYLL   — hear formal syllables and spell them all.
+  CLOZE  — fill the blank in a sentence (meaning decides the spelling).
+  BOSS   — cold challenge, no hints, all four interrogations.
+
+Game-mechanics additions (each capped at 10 questions or 10 tiles):
+  LETTER DEDUCTION  (Wordle/Hangman) — guess letters with position feedback.
+  ANAGRAM TILES     (Bananagrams/Scrabble) — build and rebuild from tiles.
+  WORD LADDER       — change one letter per step, cat → cot → dot → dog.
+  CLUSTER SPOT      (Boggle/word hunt) — find every possible word in a grid.
+  TABOO CLUES       — define or clue a word without saying it or its cousins.
+  ODD ONE OUT       (Connections) — pick the word that breaks the pattern.
+  MATCH-UP          (Go Fish/Dominoes/Bingo/Memory) — pair word with meaning,
+                      rhyme, picture, or family member.
+  DRAW IT / ACT IT  (Pictionary/Charades) — sketch or act the word's meaning.
+  MAD LIBS CLOZE    — supply words by part of speech to finish a silly story.
+  STORY CHAIN       — each player adds one word or sentence that must fit.
+
+How mechanics combine with drills: every module pairs ONE native drill (the
+skill) with TWO OR THREE game mechanics (the glue). The drill maps the
+pattern; the games retrieve it under fun pressure — which is what turns a
+taught rule into a mastered one.
+
+--------------------------------------------------------------------------------
+PART 5 — A WORD ABOUT GATES AND PROGRESS
+--------------------------------------------------------------------------------
+
+  Gate 0.8  — entry doors (G0b, G0): 8 of 10 cold words correct.
+  Gate 0.9  — standard doors: 9 of 10.
+  Gate 1.0  — Master doors (G17, G24, G40): 10 of 10.
+  Fail a gate? Re-teach the SAME module with the methods you did NOT use,
+  then re-gate with fresh words. Never gate with the practice words.
+
+Now open Door One. Barnaby is waiting.
+
+================================================================================
+PART 6 — THE TRAIL, MODULE BY MODULE
+================================================================================
+--------------------------------------------------------------------------------
+UNIT 1 — THE MEADOW (Node P1): sounds, syllables, and first patterns
+Modules G0b, G1–G5  |  Science stage: Letter Name–Alphabetic → early Within Word
+--------------------------------------------------------------------------------
+
+MODULE G0b — ALPHABET & FIRST WORDS
+(P1 • drill: soundlab • Gate: 0.8)
+
+TERM BOARD (teach one at a time):
+  LETTER  — a written mark that stands for a sound. 26 of them. Barnaby: "A
+            letter is a tiny costume a sound wears so we can see it."
+  SOUND (PHONEME) — the smallest unit of sound a mouth makes. "Bzz" has one;
+            "bee" has two.
+  VOWEL   — a letter whose sound is made with an open mouth: a, e, i, o, u
+            (and sometimes y). The loud letters.
+  CONSONANT — a letter whose sound the mouth squeezes, stops, or hums: all
+            the others. The clicky letters.
+  WORD    — sounds stuck together that carry meaning.
+
+BARNABY'S TEACH:
+  "Buzz-buzz! I'm Barnaby, and this is Honeywood Trail. Before we solve ANY
+  case, we need our tools: the alphabet. Every letter is a sound you can
+  HEAR. Watch — I say /m/… my lips hum like a sleepy bee. That's m! Here is
+  how a case works on my trail. First we LISTEN: I make a sound, you find
+  the letter that made it. Then we TRACE: draw the letter in the air with
+  your whole arm — big wing strokes! Say its sound while you trace, loud as
+  you like. Then we BUILD: we lay letters side by side and — poof! — sounds
+  become words. Cat. Three sounds, three letters, one word. Ready? Every
+  sound is a clue!"
+
+WAYS TO TEACH IT (pick 3; max 10 items each):
+  1. LISTEN & TAP (soundlab). Barnaby makes a sound; learner taps the letter.
+     Items: /s/→s, /m/→m, /t/→t, /a/→a, /p/→p, /n/→n, /d/→d, /o/→o, /g/→g,
+     /k/→c. Correct = one honey drop.
+  2. MATCH-UP GO FISH. Cards: letters on some, pictures of first sounds on
+     others (a snake for s, a moon for m). "Got a /s/?" "Go fish!" Play until
+     4 pairs are matched. Cap: 10 pairs in the deck.
+  3. AIR TRACING (VAKT). Trace each letter in the air, on the table, and on
+     your own arm — say the sound each time. Do the 10 letters from Method 1.
+     Letters b/d/p/q get extra wing-strokes: Barnaby: "These four are twins
+     wearing their costumes backwards!"
+  4. HANGMAN, FIRST WORDS. Word-list: cat, dog, map, sun, bed, big, hop, red,
+     run, mud. One letter guessed at a time; Barnaby draws only after TWO
+     wrong guesses (kind hangman). Before each guess, the learner must say a
+     sound, not just a letter name.
+
+WATCH FOR (Treiman, 1993; Read, 1986):
+  * Letter-name spelling: writing "KTN" for kitten (taking the letter's NAME
+    as its sound). This is a stage, not a defect — answer it by stretching
+    sounds: "say it slooooow."
+  * b/d and p/q reversals: normal at this stage; tie each to a cue (b has a
+    belly, d has a diaper).
+  * Vowels dropped in unstressed spots ("FLWR" for flower): ask the mouth,
+    "where does your tongue go?"
+
+THE GATE: soundlab cold round — 10 sounds and 5 tiny words, no tracing help.
+8 of 15 correct opens Door G1. "Case closed! On to the Meadow!"
+
+================================================================================
+
+MODULE G1 — CLOSED & OPEN SYLLABLES
+(P1 • drill: sort • Gate: 0.9)
+
+TERM BOARD:
+  SYLLABLE — one beat in a word. Rab-bit has two; ti-ger has two. Clap it!
+  CLOSED SYLLABLE — a beat that ENDS in a consonant, so the vowel is SHORT:
+            rab-bit, nap-kin, bas-ket.
+  OPEN SYLLABLE — a beat that ENDS in a vowel, so the vowel says its NAME:
+            ti-ger, ro-bot, pa-per.
+  SHORT VOWEL — the quick, plain sound: /ă/ as in apple.
+  LONG VOWEL — when the vowel says its own name: /ī/ as in tiger.
+
+BARNABY'S TEACH:
+  "Here's my favorite door trick. Every syllable is a little room. If the
+  room is CLOSED — a consonant slams the door shut — the poor vowel can only
+  squeak its short sound: rab! bit! Nap! kin! But if the door is left OPEN —
+  the room ends in the vowel — the vowel stretches out and sings its own
+  name: TII-ger! Rooo-bot! Paaa-per! Listen with your ears: rab-bit has two
+  closed rooms, ti-ger has two open ones. Now YOU be the detective: in
+  mu-sic, is the first room open or closed? …Open! That's why it says mooo!
+  Every sound is a clue!"
+
+WAYS TO TEACH IT:
+  1. SYLLABLE SORT (drill). Two buckets: SHORT ROOM (closed) vs NAME SAYS IT
+     (open). Sample words (10): rabbit, napkin, basket, magnet, kitten,
+     tiger, robot, paper, music, hotel. Learner claps first, sorts second,
+     and must say the vowel sound out loud as they place each card.
+  2. WORD LADDER, DOOR GAME. Give one word; learner builds neighbors by
+     changing the first letter, keeping the room type: nap→napkin→mapkin…
+     no — keep it real words: nap→tap→top→cop (all closed), then
+     go→so→no→me→be (all open). Ten rungs max; each rung gets one honey
+     drop and one clap-check of the syllable.
+  3. ODD ONE OUT. Four words, three share a room type: e.g. tiger, robot,
+     paper, basket → basket is the odd bee (closed first room). Ten rounds:
+     kitten, tiger, music, robot / basket, hotel, over, even / magnet,
+     paper, sofa, pupil… Learner must SAY WHY ("that room is closed!").
+  4. STORY CHAIN. Barnaby starts: "A tiger named Robo opened a paper shop."
+     Each player adds one sentence with one new sort-word, and the table
+     claps and classifies its syllables. 10 sentences max.
+
+WATCH FOR:
+  * Sorting by sight not sound: learner puts "hotel" with closed words
+    because of the t. Make them listen with eyes closed first.
+  * Misreading open-syllable words as short ("hop" inside "hope" will come
+    in G5): praise the attempt as logic.
+
+THE GATE: hear-drill, 10 words cold (5 closed, 5 open), learner sorts AND
+spells. 9 of 10 opens G2.
+
+================================================================================
+
+MODULE G2 — VOWEL TEAMS
+(P1 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  VOWEL TEAM — two vowels that hold hands and make ONE new sound: ai, ea,
+            oa, ay, ie.
+  WALKING RULE — "When two vowels go walking, the first does the talking":
+            in rain, the a does the talking, the i stays quiet.
+  PATTERN (rime) — the end of a word that rhymes: -ain in rain, train, main.
+
+BARNABY'S TEACH:
+  "Sometimes two vowels team up like partners on patrol. They hold wings and
+  make ONE sound together. And here's the bee-law: the FIRST vowel does the
+  talking! /ai/ in rain. /oa/ in boat. /ea/ in leaf. /ay/ in play. /ie/ in
+  pie. Your detective job: when you HEAR one of those sounds at the end of a
+  beat, ask, 'Is a team hiding here?' Then spell the WHOLE team — both
+  wings, never one. A one-winged team falls out of the sky! Ra-n… no! R-A-I-N!"
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: rain, train, boat, coat, leaf, team,
+     play, day, pie, tie. Learner repeats, claps the beat, names the team,
+     then spells it.
+  2. MATCH-UP DOMINOES. Tiles have word-starts and team-ends: "tr" + "ain,"
+     "b" + "oa" + "t". Chain ten dominoes into a train across the table;
+     every join must be read aloud.
+  3. CLUSTER SPOT (Boggle-lite). A 3×3 letter grid hides 8–10 team words.
+     Find them in 3 minutes: grid seeded with r-a-i-n-t-o-b-s-y hiding rain,
+     rain, tin, ton, rat, bay, soy, sat, bat, tray.
+  4. WORD LADDER BY TEAM. Change ONE letter, keep the team: rain→main→maid
+     →said(→watch: said breaks the rule — Barnaby: "REBEL WORD! It went to
+     the dark meadow!") → rungs: rain, main, maid, maid→bait→beat→meat→seat
+     (switch teams) — 10 rungs max, learner reads every rung aloud.
+
+WATCH FOR:
+  Spelling the team with one letter ("ran" for rain): the ear heard one
+  sound, so the hand wrote one letter. Fix: "how many wings does this team
+  have?" Have the learner tap once but write twice.
+
+THE GATE: hear-drill, 10 cold team words. 9 of 10 opens G3.
+
+================================================================================
+
+MODULE G3 — BOSSY R
+(P1 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  BOSSY R — the letter r right after a vowel; it changes the vowel's sound.
+  /ar/ — what r does to a: car, farm, shark.
+  /or/ — what r does to o: corn, fork, storm.
+  /er/ — what r does to e, i, AND u: her, bird, turn. (Three spellings,
+            one sound — er, ir, ur are triplets.)
+
+BARNABY'S TEACH:
+  "R is the bossiest letter in Honeywood. When R walks up behind a vowel, it
+  shouts, 'Not YOUR sound — MY sound!' So a forgets it's a and says /ar/:
+  car! farm! O forgets it's o and says /or/: corn! fork! And here's the sneak
+  part: e, i, and u ALL get bossed into the same sleepy /er/ — her, bird,
+  turn. That's why /er/ is the trickiest clue in the Meadow: your ears can't
+  tell which triplet it is, so you must interrogate — 'which spelling do I
+  know in my wings?' Look at it, say it, write it, three days in a row."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: car, farm, corn, fork, storm, her, bird,
+     turn, hurt, star. Learner says the bossed sound aloud before spelling.
+  2. ODD ONE OUT (triplet hunter). Four /er/ words, one spelled differently:
+     her, bird, turn, fern (odd = her? no — craft sets so the odd one is the
+     UNUSUAL spelling, e.g. word, worm vs. burn, turn, churn). Learner justifies.
+  3. MATCH-UP MEMORY. Pairs of rhyming r-cards: star/far, corn/horn,
+     bird/third, turn/burn, hurt/curl. Flip two; read the pair aloud if they
+     match. 10 pairs max in play.
+  4. HANGMAN WITH A HINT. Barnaby reveals where the bossy r sits before the
+     first guess: "_ _ r _". Learner narrows by sound first (is it /ar/,
+     /or/, or /er/?), then letters. 10 words.
+
+WATCH FOR:
+  * Writing /er/ as "er" everywhere ("birrd," "torn" for turn): drill the
+    triplets as separate LOOK-cards, since ears cannot decide — only eyes
+    and memory can.
+  * er/ir/ur confusion is EXPECTED and logical (Treiman, 1993); re-teach as
+    "triplets who share one sound but wear different name-tags."
+
+THE GATE: hear-drill, 10 cold words, at least 4 with /er/. 9 of 10 opens G4.
+
+================================================================================
+
+MODULE G4 — DIGRAPHS & BLENDS
+(P1 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  DIGRAPH — two letters that make ONE completely new sound: ch, sh, th, wh,
+            ph. Neither letter is itself anymore.
+  BLEND  — two (or three) consonants side by side that KEEP their own sounds,
+            said fast together: st, fl, dr, bl, tr.
+  TRIGRAPH — three letters, one new sound (preview for G7: tch).
+
+BARNABY'S TEACH:
+  "Some letters work alone, some work as a TEAM, and some just stand CLOSE
+  together. A digraph is two letters who gave up their own voices and made a
+  brand-new one: c-h doesn't say /k/…/h/, it says /ch/ — choo choo! S-h says
+  /sh/ — be quiet, we're in the library! T-h says /th/ — stick your tongue
+  out slightly, like this. A blend is different: s-t keeps BOTH sounds but
+  says them fast: sss-t, stop! When you spell, digraphs are ONE unit — write
+  the whole team — and blends are a fast line-up of everyone: you must spell
+  every letter you hear, even the sneaky quiet ones in a blend."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: ship, chin, when, fish, bath, stop,
+     flip, drum, crash, branch (crash and branch mix a blend AND a digraph).
+     Learner first labels: digraph or blend? Then spells.
+  2. CLUSTER SPOT. Letter grid hiding digraph words; rule of the hunt: you
+     may only claim a word if you SAY its digraph sound when you circle it.
+     Grid (5×4) seeded to hide ship, shop, that, wish, chip, thin, ring,
+     sang, king, lung, hang.
+  3. ANAGRAM TILES (Bananagrams). A pile of letter tiles plus "team tiles"
+     (ch, sh, th, wh, ph glued on one tile). Build 8 real words in 4 minutes;
+     team tiles can never be split. Then flip the rule: build 5 BLEND words
+     where singles only.
+  4. ACT IT (Charades). Cards: fish, ship, chat, dash, thrash, splash, march,
+     chirp, shush, thump. Act the verb/thing; guessers must SPELL the word
+     to score, naming the digraph or blend first.
+
+WATCH FOR:
+  * Digraph written as one letter ("sip" for ship): the ear heard one sound,
+    so one letter felt honest. Fix: tap the team tile — digraphs are one
+    sound but TWO letters.
+  * th/v confusion (they share lip position): mirror work, tongue visible
+    for th.
+
+THE GATE: hear-drill, 10 cold words mixing both. 9 of 10 opens G5.
+
+================================================================================
+
+MODULE G5 — MAGIC E IN LONG WORDS
+(P1 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  MAGIC E (SILENT E) — a final e that says nothing itself but reaches back
+            over ONE consonant and makes the vowel say its name: hat → hate.
+  VOWEL-CONSONANT-E (VCe) — the pattern's address: vowel, then one consonant,
+            then e. That's where magic e lives.
+  LONG VOWEL — the vowel saying its own name (see G1).
+
+BARNABY'S TEACH:
+  "Magic e is a shy wizard. It stands at the end of the word and says
+  nothing… but it throws one magic spell BACKWARD, over exactly one
+  consonant, and — poof! — the vowel gets long and says its own name: hat
+  becomes haaate! And here's the wizard's rule: the spell can only jump ONE
+  consonant. In 'hate,' it jumps the t. In longer words the same wizard
+  hides in the middle: in 'invite,' magic e sits at the end and zaps the i
+  in vi: in-VITE. Detective job: find the e at the end, count back one
+  consonant, and ask, 'which vowel got zapped?' The e is silent, but it is
+  NEVER useless."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: make, hope, ride, note, cute, invite,
+     complete, describe, escape, mistake. Learner circles the magic e and
+     arrows back to the zapped vowel BEFORE spelling.
+  2. WORD LADDER WITH/WITHOUT THE WIZARD. Same three letters, toggle the e:
+     tap→tape→tame→time→tide→wide→wine→win (drop the wizard!)→win→fin.
+     At every rung the learner says whether the wizard is on duty and what
+     vowel sound results. 10 rungs.
+  3. DRAW IT (Pictionary). Cards: kite, cake, rope, globe, slide, flute,
+     crate, drive, stove, plane. Draw the THING; guessers score by spelling
+     it and pointing to the magic e.
+  4. MAD LIBS CLOZE. A silly story with 10 blanks, each demanding a magic-e
+     word by part of speech: "The _ (adjective: brave) knight rode his _
+     (noun) past a _ (adjective) dragon…" Fill, read aloud, then spell all
+     ten filled words.
+
+WATCH FOR:
+  * Dropping the e when spelling long-vowel words ("mak," "hop" for hope):
+    the e is unhearable. Fix: Barnaby's chant — "the wizard is silent, not
+    absent." Learner writes the word, then draws the spell-arrow from e to
+    vowel.
+  * Over-generalizing: adding e everywhere ("cattte"). Sort-with-buckets fix:
+    magic e words vs. G1 closed words side by side.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens Door 6 — the Cloverfield!
+Super Challenge S5 (meadow sounds: G2+G3+G4+G5 mixed) also unlocks now.
+
+================================================================================
+--------------------------------------------------------------------------------
+UNIT 2 — THE CLOVERFIELD (Node P2): endings, helpers, and word changers
+Modules G6–G10  |  Science stage: Within Word Pattern
+--------------------------------------------------------------------------------
+
+MODULE G6 — THE FLOSS RULE
+(P2 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  FLOSS RULE — after a SHORT vowel in a ONE-syllable word, double the letters
+            f, l, s (and sometimes z): fluff, bell, miss, buzz.
+  SHORT VOWEL — the quick vowel sound (see G1).
+  DOUBLING — writing the same letter twice so the vowel in front stays short.
+  (The name comes from the flagship word: fLoss — f, l, ss.)
+
+BARNABY'S TEACH:
+  "Why do fluff, bell, and miss wear DOUBLE letters at the end? Here's my
+  bee-theory: a short vowel is a tiny bee in a tiny room, and if the room
+  has only ONE consonant at the end, the vowel gets squeezed and stretches
+  long! So we send in a bodyguard — we DOUBLE the consonant: f-ff, l-ll,
+  s-ss. Two guards hold the door shut, and the vowel stays short: flu-ff,
+  be-ll, mi-ss, bu-zz. The password to remember it all is FLOSS: f, l, and
+  ss — sometimes z buzzes along too. Detective question: is it ONE syllable?
+  Is the vowel SHORT? Then call the bodyguards!"
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: fluff, bell, miss, buzz, hill, grass,
+     tell, dress, still, fuzz. Learner checks the two questions aloud
+     ("one syllable? short vowel?") before spelling.
+  2. SORT. Two buckets: DOUBLE GUARDS (floss words) vs SINGLE GUARD. Words
+     (10): bell, mail, mess, heel, jump, puff, gas, hiss, stamp, quiz.
+     Every placement needs the reason said aloud.
+  3. STORY CHAIN, FLOSS DAY. "On Monday the class went to the fair…" Each
+     player adds a sentence that must include one floss word, and the table
+     shouts "BODYGUARDS!" when they hear the double. 10 sentences max.
+  4. ODD ONE OUT. Four words, three floss, one pretender: hill/hull/hall/
+     hail (hail — no short vowel). 10 rounds, justify each.
+
+WATCH FOR:
+  * Under-doubling ("mis" for miss): the sound is identical, so this is
+    guessing, not logic. Fix: the two-question ritual BEFORE writing.
+  * Over-doubling ("sill" for sail): review the SHORT vowel check.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G7.
+
+================================================================================
+
+MODULE G7 — CK, DGE, TCH
+(P2 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  /k/ AFTER A SHORT VOWEL — spelled ck, never just k, at the end of a short
+            one-syllable word: duck, kick, rock.
+  /j/ AFTER A SHORT VOWEL — spelled dge: edge, fudge, badge.
+  /ch/ AFTER A SHORT VOWEL — spelled tch: catch, fetch, kitchen.
+  HELPER LETTER(S) — the extra letter(s) added because a short vowel is not
+            allowed to end a word right against k, j, or ch.
+
+BARNABY'S TEACH:
+  "Honeywood has a strange bee-law: a short vowel may NEVER end a word while
+  sitting right next to k, j, or ch. The rule says: give them helpers! So
+  after a short vowel, /k/ brings a friend c and becomes ck — duck! /j/ puts
+  on a d costume and becomes dge — fudge! /ch/ grabs a t and becomes tch —
+  catch! Listen closely, detective: when you hear a short vowel and then
+  one of those three sounds at the end, you KNOW helpers are hiding in the
+  spelling. Short vowel + /k/ = ck. Short vowel + /j/ = dge. Short vowel +
+  /ch/ = tch. Case pattern, case closed!"
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: duck, kick, rock, edge, fudge, badge,
+     catch, fetch, pitch, stretch. Learner states the law aloud first:
+     "short vowel — helpers coming!"
+  2. LETTER DEDUCTION (Wordle-style). Five-letter grid; Barnaby marks green/
+     yellow tiles. Starters: c-l-a-t-c-h (learner must reason WHY tch, not
+     ch), d-u-d-g-e, r-o-c-k-e-t, b-a-d-g-e, s-w-i-t-c-h. 5 puzzles, 3
+     guesses each.
+  3. SORT (triple buckets). /k/ enders: ck vs k vs c — words (10): duck,
+     book, music, kick, milk, picnic, sock, backpack, comic, stick. Learner
+     explains each: short vowel? then ck.
+  4. ANAGRAM TILES. Tiles: du, ck, ed, ge, ca, tch, lo, ck, ri, dge, ma, tch.
+     Build 8 words in 4 minutes; the glued helper-tiles can never be split,
+     which physically teaches "helpers travel together."
+
+WATCH FOR:
+  * "doch" for "dock," "woch" for "watch": the helper law hasn't stuck.
+    Chant: "short vowel can't touch k, j, ch — call the helpers!"
+  * Over-use of tch after long vowels ("maichtch"): contrast pairs listen:
+    reach (long — no t) vs. catch (short — t).
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G8.
+
+================================================================================
+
+MODULE G8 — SOFT C & SOFT G
+(P2 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  HARD C — /k/ sound: cat, cup, corn.
+  SOFT C — /s/ sound: city, circus, ice.
+  HARD G — /g/ sound: goat, gum, game.
+  SOFT G — /j/ sound: giant, gem, cage.
+  THE TRIGGER — c and g go soft ONLY before e, i, or y.
+
+BARNABY'S TEACH:
+  "C and g are twins with two voices. Before a, o, u they're LOUD: cat, cot,
+  cut — goat, got, gum. But before e, i, or y they whisper: c says /s/ —
+  city, circus, ice! G says /j/ — giant, germ, gym! Here's the bee-trick: e,
+  i, and y are the SOFTENING SQUAD. Whenever one of them stands right after
+  c or g, the big letter whispers. Detective ritual: before you spell a
+  /k/ or /s/… or /g/ or /j/… sound, look ahead — is the softening squad
+  standing next in line? Face says soft, back says hard."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: city, ice, face, giant, gem, gym, race,
+     cage, cycle, cent. Learner names the squad letter (e/i/y) before
+     spelling.
+  2. SORT (four buckets). HARD C, SOFT C, HARD G, SOFT G — words (10):
+     cat, cent, corn, rice, goat, gem, gum, magic, cup, cycle.
+  3. TABOO CLUES. Barnaby (or a learner) clues a target word WITHOUT saying
+     it or any word sharing its hard/soft family: target "circus" — "a show
+     with clowns… big top… elephants!" Guessers must SPELL the word and name
+     why c is soft. 10 targets.
+  4. ODD ONE OUT. Sets where three words share a c-voice: cent, city, cycle,
+     cow (cow — hard! but the squad isn't there). Learner justifies with the
+     rule. 10 rounds.
+
+WATCH FOR:
+  * Spelling /s/ at word-start as "s" always ("ircle" for circle): teach the
+    reverse check too — "did you HEAR /s/ but see no s? Check for soft c."
+  * get/give preview: g is hard before e here — flag as "rebel words"
+    (coming back in later review), keep the rule clean.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G9.
+
+================================================================================
+
+MODULE G9 — NO WORD ENDS IN V
+(P2 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  THE NO-V LAW — English words do not end in the letter v.
+  SILENT E AS BODYGUARD — the e added at the end (have, give, love) to obey
+            the law. It is silent, but it has a job.
+  (Bonus distinction: here the e does NOT make the vowel long — give has a
+  short i. Barnaby calls this "a bodyguard who guards the law, not the
+  vowel.")
+
+BARNABY'S TEACH:
+  "Another bee-law, and this one is my favorite because I tested it
+  personally: NO English word ends in v. Try to think of one… lov? giv?
+  hav? Nope! Every time, English sneaks a silent e onto the end as a
+  BODYGUARD: have, give, live, love. Now, careful, detective — this
+  bodyguard is different from magic e! In hate, magic e makes the vowel
+  LONG. In give, the e is just guarding the law — the i stays SHORT. How do
+  you tell them apart? You use your ears AND your eyes: hear the vowel
+  first, then let the e be whatever it must be. Either way — v never stands
+  alone at the end of a word!"
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: have, give, live, love, dove, above,
+     serve, curve, solve, glove. Learner chants "no word ends in v" before
+     each spelling.
+  2. ODD ONE OUT. Which word is FAKE (breaks the law)? Sets: lov/love,
+     giv/give, hav/have, mov/move — 10 rounds of spot-the-lawbreaker; the
+     learner must ADD the bodyguard to fix the fake.
+  3. MATCH-UP (Bingo). 3×3 cards of v-words; Barnaby calls meanings ("the
+    opposite of hate"), players cover the word AND spell it aloud to claim
+    the square. 10 calls max.
+  4. MAD LIBS CLOZE. A short funny story with 10 blanks all needing v-ending
+     words: "I _ my grandma a lot. She _ on a farm and keeps doves…" Fill,
+     read, spell each.
+
+WATCH FOR:
+  * "hav," "giv": the classic under-protected v. Fix: Barnaby's checklist —
+    "v at the end? Where's its bodyguard?"
+  * Confusing give/magic-e: contrast-listen hate vs. have; the e's job
+    differs, and that's fine — laws and magic can coexist.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G10.
+
+================================================================================
+
+MODULE G10 — PLURALS
+(P2 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  SINGULAR — one of something: cat.
+  PLURAL — more than one: cats.
+  -S — the default plural ending.
+  -ES — added after s, ch, sh, x, z, because you can hear the extra syllable:
+            box → boxes, church → churches.
+  Y TO I — after a consonant + y, change y to i and add -es: baby → babies.
+            After a VOWEL + y, just add -s: day → days.
+
+BARNABY'S TEACH:
+  "When a word invites friends over, it changes its coat. Mostly it just
+  adds a little s: one cat, two cats. But some words need a bigger coat —
+  if the word already ends in a sizzling sound (s, ch, sh, x, z), you can't
+  hear the s by itself, so you add es and get a whole new syllable: box-es!
+  church-es! And the y words are sneaky: if a consonant holds the y's hand,
+  y changes to i and takes es — bab-ies! But if a VOWEL holds y's hand, y
+  is happy and just adds s — days, boys, keys. Detective ritual: listen to
+  the END of the word. Do you hear a new syllable? That's your es clue!"
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: cats, boxes, churches, babies, days,
+     wishes, foxes, keys, lunches, puppies. Learner says singular + plural
+     aloud first ("box… boxes — I hear a new syllable!").
+  2. SORT (three buckets). ADD S / ADD ES / Y TO I — words (10): dogs,
+     dishes, babies, toys, benches, buses, boys, candies, hats, matches.
+  3. STORY CHAIN, ZOO DAY. "At the zoo we saw two ___." Each player adds a
+     plural; the table votes on the coat (s/es/y-to-i) before it counts.
+     10 animals min.
+  4. CLUSTER SPOT. A word-grid of singulars and plurals mixed (bus, buses,
+     fox, box, penny, pennies, play, plays…): hunt all 10 plural words and
+     sort them as you find them.
+
+WATCH FOR:
+  * "boxs," "churchs": the new syllable wasn't heard. Fix: exaggerate the
+    plural aloud — "box-IZ" — the ear will demand the e.
+  * "babys": the y-to-i law needs the consonant check — contrast baby/babies
+    with day/days every time.
+
+THE GATE: hear-drill, 10 cold plurals. 9 of 10 opens the Orchard — P3!
+Super Challenge S11 (soft c/g + ending patterns: G8+G9+G10+G11) unlocks soon.
+
+================================================================================
+--------------------------------------------------------------------------------
+UNIT 3 — THE ORCHARD (Node P3): meaning pieces and word-building
+Modules G11–G13, G0  |  Science stage: Syllables & Affixes (entry)
+--------------------------------------------------------------------------------
+
+MODULE G11 — PREFIXES re-, un-, pre-, dis-, mis-
+(P3 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  PREFIX — a meaning piece added to the FRONT of a word. It never changes the
+            spelling of the base word.
+  BASE WORD — the word that holds the core meaning: do, lock, heat, view.
+  re- — again: redo, replay.
+  un- — not, or the reverse of: undo, unhappy.
+  pre- — before: preview, preheat.
+  dis- — not, or the opposite: disagree, dishonest.
+  mis- — wrongly: misspell, misplace.
+
+BARNABY'S TEACH:
+  "A prefix is a backpack a word wears on its FRONT. The backpack carries a
+  meaning — again, not, before, wrong — and the word inside stays exactly
+  the same! Redo: the base is do, the backpack says AGAIN. Preview: base
+  view, backpack BEFORE. The golden detective rule: spell the prefix, then
+  the base, straight across, letter by letter — nothing in the middle
+  changes, nothing doubles, nothing disappears. When you meet a long word,
+  first ask: is it wearing a backpack? Unzip it, and the spelling gets easy
+  all by itself."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: redo, unfair, preview, dislike, misplace,
+     rewrite, unlock, precook, disobey, mistaken. Learner unzips aloud:
+     "un + fair" before spelling.
+  2. MATCH-UP DOMINOES. Ten prefix tiles (re, un, pre, dis, mis — two each)
+     and ten base tiles. Chain prefix-to-base, read the new word, say the
+     backpack meaning, then WRITE it. No base may change spelling.
+  3. ACT IT (Charades). Cards: redo, undo, replay, preview, misplace,
+     disagree, refill, unpack, preshave (silly!), misread. Act the verb;
+     guessers score by unzipping it aloud AND spelling it.
+  4. MAD LIBS CLOZE. A story with 10 prefix blanks: "Before the show, we
+     decided to ___ (view it early)…" Fill, read, spell.
+
+WATCH FOR:
+  * Double-letter merging errors ("unnnhappy," "misspell" with one s is
+    RIGHT for mis- but tempting to double): rule — the backpack never adds
+    or steals letters; spell it as two pieces. (Misspell really does have
+    two s's: mis + spell. Investigate rather than memorize — SWI spirit.)
+  * Guessing prefixes that aren't there ("re" inside "read"): the backpack
+    must carry MEANING — read is not re-ad.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G12.
+
+================================================================================
+
+MODULE G12 — SUFFIXES -ful, -less, -ness, -ly, -er, -or
+(P3 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  SUFFIX — a meaning piece added to the END of a word. The base keeps its
+            spelling.
+  -ful — full of: careful, hopeful.
+  -less — without: careless, hopeless.
+  -ness — makes a "state" noun: kindness, darkness.
+  -ly — makes an adverb (tells HOW): slowly, badly.
+  -er / -or — a person or thing that does it: teacher, actor.
+
+BARNABY'S TEACH:
+  "If a prefix is a front backpack, a suffix is a little cart the word pulls
+  BEHIND it. Each cart carries a meaning: -ful means FULL OF — careful, full
+  of care. -less means WITHOUT — careless, without care. -ness turns a word
+  into a thing: dark → darkness. -ly tells you HOW: slow → slowly. And -er
+  or -or names the doer: teach → teacher, act → actor. The golden rule is
+  the same as backpacks: the word inside stays put. care + ful = careful —
+  nothing changes in the middle. Unzip, or unhitch, and spell in pieces."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: careful, careless, kindness, slowly,
+     teacher, actor, helpful, darkness, player, visitor. Learner unhitches
+     aloud before spelling.
+  2. SORT (by cart meaning). Buckets: FULL OF / WITHOUT / DOER / TELLS HOW /
+     MAKES A THING — words (10): fearless, lovely, singer, goodness, useful,
+     endor (trick: not a word — good detective catches it), walker, softly,
+     thankless, brightness.
+  3. ODD ONE OUT. Sets like: hopeful, thankful, helpful, handful (handful is
+     a real word but its -ful means "a hand's amount," not "full of" —
+     discuss!) — 10 rounds, meaning-first justification.
+  4. MATCH-UP (Go Fish). Base cards and suffix cards: "Do you have a -ness?"
+     "Go fish!" When paired, the pair-holder must define the new word and
+     spell it. Play to 5 pairs.
+
+WATCH FOR:
+  * "carefull" (double l): the base already ends in l; the cart adds one
+    more, total two — count them aloud, it's logical not lucky.
+  * -er/-or confusion: both name doers; teach look-and-lock pairs (teacher/
+    actor) as sight partners.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G13.
+
+================================================================================
+
+MODULE G13 — COMPOUND WORDS
+(P3 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  COMPOUND WORD — two whole words joined into one new word: note + book =
+            notebook, rain + bow = rainbow.
+  BASE (here) — each of the two whole words inside a compound.
+
+BARNABY'S TEACH:
+  "Some words are two bees in one hive! Notebook is NOTE and BOOK standing
+  wing to wing. Rainbow is RAIN and BOW. The detective trick: find the two
+  small words hiding inside the big one, then spell the first, then the
+  second — the seam between them is your map. Say the big word, clap its
+  beats, and listen: does each beat sound like a word you know? Sun-shine.
+  Bed-room. But careful — a real compound is two REAL words with a MEANING
+  team-up: butter + fly = butterfly is real, even if no butter flies! Your
+  ears find the seam; your brain checks the meaning."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: notebook, rainbow, bedroom, sunlight,
+     playground, birthday, cupcake, doghouse, toothbrush, waterfall. Learner
+     splits aloud, spells each half, then the whole.
+  2. DRAW IT (Pictionary). Cards of compounds split into two pictures:
+     draw "rain" + "bow," table guesses the compound and spells it whole.
+     10 compounds.
+  3. ODD ONE OUT. Four words, three true compounds: sunflower, football,
+     carpet, bookshelf (carpet is NOT car + pet — great case!). Learner
+     proves it by meaning. 10 rounds.
+  4. MATCH-UP (Memory). Half-words on face-down cards: sun/flower, cup/cake,
+     rain/bow, foot/ball… flip two to build compounds; the builder spells
+     the compound aloud to keep the pair.
+
+WATCH FOR:
+  * Re-spelling a half ("sundlight"): the seam is a joining, not a change —
+    each half keeps its exact letters.
+  * Double letters at the seam ("classsroom" or "clasroom"): class + room
+    keeps both s's — count them aloud.
+
+THE GATE: hear-drill, 10 cold compounds. 9 of 10 opens the door to Mountain
+Camp M1 — and G0 unlocks here as a bonus hive-side quest.
+
+================================================================================
+
+MODULE G0 — QUICK-WIN WORDS (the Hive's Ten Tricksters)
+(Node G0 • drill: hear • Gate: 0.8)
+
+TERM BOARD:
+  ANCHOR — a picture or a small word hiding INSIDE a tricky word, which your
+            memory grabs onto: definitely hides FINITE; necessary has one
+            Collar and two Sleeves.
+  DECODABLE (here) — a tricky word that turns easy once you see its anchor.
+
+BARNABY'S TEACH:
+  "These ten words look like rule-breakers, but they're not — they're
+  wearing disguises! Definitely has FINITE hiding inside: def-inite. Look —
+  finite! Necessary? Picture a shirt: one Collar (one c) and two Sleeves
+  (two s's): ne-cessary. Once you paint the picture, the word can't trick
+  you again. There are no irregular words, detectives — only uninvestigated
+  ones. Investigate, and every tricky word gives up its anchor."
+
+THE TEN (with anchors):
+  definitely → def-FINITE          necessary → one Collar, two Sleeves
+  separate → sep-A-RATE (a rat in the middle: sep-a-RAT-e)
+  business → busi-NESS (a busy bee in a nest)
+  friend → the END of the word is END: fri-END
+  because → bees cause things: be-cause ("bees cause honey")
+  said → say + d, the y turned into a d
+  people → the first two letters are "pe" like in pencil: pe-o-ple
+  again → a gain: "a-gain, a-gain!"
+  could → cou-LD (could, would, should are triplet brothers: -ould)
+  rhythm → "Rhythm Has Your Two Hips Moving"
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). All 10, anchor said aloud first, then spelled.
+  2. DRAW IT. Learner draws the anchor picture for each word (a shirt with
+     one collar, two sleeves) on the back of a word card. Pictures ARE the
+     spelling lesson.
+  3. MATCH-UP (Memory). Word cards face-down; match word to its anchor
+     description card ("one Collar, two Sleeves" ↔ necessary). To keep a
+     pair, spell the word aloud.
+  4. STORY CHAIN. Each player adds one sentence using one trickster word;
+     the table repeats the anchor aloud each time ("because — bees cause
+     honey!"). 10 sentences.
+
+WATCH FOR:
+  Anchor-crutch fading after a week: re-drill with anchors hidden, then
+  re-painted. The anchor is scaffolding; the mapped spelling is the goal.
+
+THE GATE: 10 cold words, anchor said silently. 8 of 10 (Gate 0.8) reopens
+the Orchard door if it was skipped.
+
+================================================================================
+--------------------------------------------------------------------------------
+UNIT 4 — MOUNTAIN CAMP M1 (words that sound alike) and M2 (hidden syllables)
+Modules G14–G19  |  Science stage: Syllables & Affixes
+--------------------------------------------------------------------------------
+
+MODULE G14 — HOMOPHONES I
+(M1 • drill: cloze • Gate: 0.9)
+
+TERM BOARD:
+  HOMOPHONE — two words that SOUND the same but have different spellings AND
+            different meanings: their / there, to / too / two.
+  SENTENCE DETECTIVE — the sentence around the word tells you which MEANING
+            fits, and the meaning tells you the spelling.
+  OWNERSHIP (their) — belonging to someone: their dog.
+  PLACE (there) — a location: over there.
+  NUMBER (two) — the count 2 (remember: two has a w, like twin — things in
+            pairs come in twos).
+
+BARNABY'S TEACH:
+  "Some words are spies wearing identical costumes — they SOUND exactly the
+  same! Their, there… to, too, two… your, you're. Same voice, different
+  word. How do we unmask a spy? We interrogate the SENTENCE. 'THEIR dog' —
+  whose dog? Ownership! That's t-h-e-i-r. 'Over THERE' — where? A place!
+  t-h-e-r-e. 'TWO dogs' — how many? The number with the w, like twin!
+  t-w-o. The sentence is the detective, the meaning is the clue, and the
+  spelling follows the meaning. Never spell a homophone without a sentence
+  — that's arresting a spy without evidence!"
+
+WAYS TO TEACH IT:
+  1. CLOZE (drill). 10 sentences with blanks; learner chooses and SPELLS:
+     "___ going to ___ house." / "I ate ___ ___ many cookies." /
+     "___ are three b___ in the yard." (their/there; too/to; two, bees.)
+  2. MATCH-UP (Memory). Homophone pairs face-down (their/there, to/too,
+     to/two, your/you're, its/it's, than/then, lose/loose, weather/whether);
+     to keep a pair, give one sentence for EACH word.
+  3. TABOO CLUES. Clue one homophone WITHOUT saying it or its twin:
+     "belonging to those kids over there—no wait, that's the other one!"
+     Guessers spell it. 10 targets.
+  4. STORY CHAIN, SPY STORY. Each player adds a sentence that must use BOTH
+     members of one homophone pair correctly. Table checks both spellings
+     aloud. 10 sentences.
+
+WATCH FOR:
+  * Spelling by sound alone (the #1 homophone trap): institute the
+    no-sentence-no-spelling rule from day one.
+  * its/it's: teach the apostrophe as a little tail that means "it IS" —
+    coming back in review; keep the sentence test supreme.
+
+THE GATE: cloze, 10 cold sentences. 9 of 10 opens G15.
+
+================================================================================
+
+MODULE G15 — HOMOPHONES II (Grown-up homophones)
+(M1 • drill: cloze • Gate: 0.9)
+
+TERM BOARD:
+  COMPLIMENT — praise: "I give a complIment."
+  COMPLEMENT — something that completes: "the wine complEments the meal."
+  PRINCIPAL — the head person (your PAL): the school principal.
+  PRINCIPLE — a rule you believe in: a matter of principle.
+  STATIONARY — standing still: a stationary bike.
+  STATIONERY — writing paper (letters!): stationery has e for Envelopes.
+  AFFECT — a verb, to change: the rain affected our picnic.
+  EFFECT — a noun, a result: the rain had an effect.
+  CAPITAL — a city, or big letters, or money.
+  CAPITOL — the building where a government meets (it has a dome like an o).
+
+BARNABY'S TEACH:
+  "Welcome to the grown-up wing of the spy agency. These spies sound
+  identical but their meanings split cleanly — and each one carries its own
+  memory trick. ComplIment with an I: 'I praise YOU.' ComplEment with an E:
+  it complEtes the set. The principAL is your PAL; a princIple is something
+  you belIeve. StATIONary — a car that is stAYING; stationEry — E for
+  EnvelopEs. AffEct is an action (verbs act!); the EffEct is the End
+  result. And the capitol Building has a Dome — draw it, remember the o.
+  Say the sentence, decide the meaning, and the spelling walks in the door."
+
+WAYS TO TEACH IT:
+  1. CLOZE (drill). 10 cold sentences: "The wine ___ the cheese." /
+     "Our ___ gave a ___." / "The pedals were ___ so we stood still." /
+     "How will this ___ my ___?"
+  2. MATCH-UP (Go Fish). Meaning cards ↔ word cards: "Do you have the word
+     for 'a result'?" "Effect — go fish!" Keeper spells it with its trick.
+  3. ODD ONE OUT / WRONG-WORD HUNT. Barnaby writes 10 sentences with ONE
+     wrong homophone each; learners play error detective, name the wrong
+     spy, and repair the spelling.
+  4. STORY CHAIN, FORMAL DINNER. Each sentence must use one grown-up pair
+     correctly, both spelled aloud. 10 sentences.
+
+WATCH FOR:
+  Affect/effect slips even after teaching: anchor on part of speech —
+  "is the word DOING something (affect) or NAMING a result (effect)?"
+
+THE GATE: cloze, 10 cold sentences. 9 of 10 opens G16.
+
+================================================================================
+
+MODULE G16 — HOMOPHONES III (same sound, different job)
+(M1 • drill: cloze • Gate: 0.9)
+
+TERM BOARD:
+  ACCEPT — to take in: accept the gift.
+  EXCEPT — to leave out: everyone except Ben.
+  ASSURE — to promise to someone.
+  ENSURE — to make certain.
+  INSURE — to protect with a policy. (A trio!)
+  PERSONAL — private, belonging to one person.
+  PERSONNEL — the people who work somewhere.
+  BESIDE — next to.
+  BESIDES — in addition to.
+
+BARNABY'S TEACH:
+  "Same sounds again — but this time the twins have different JOBS. Accept
+  takes things IN; except leaves things OUT — the ex- in except is the same
+  ex- as in exit: it shows things the door! Assure, ensure, insure: one
+  promises, one makes certain, one protects with a policy. Personal is
+  YOURS; personnel are the PEOPLE — hear that -nel? It hides 'people.'
+  Beside is a place (next to); besides is an idea (in addition). The
+  sentence still runs the case — and now you know WHY the ex- means out."
+
+WAYS TO TEACH IT:
+  1. CLOZE (drill). 10 sentences: "We all went ___ Jamie." / "Please ___ my
+     apology." / "Everyone was there ___ me." / "Put your bag ___ the
+     door. ___, bring a snack."
+  2. SORT (job buckets). TAKE IN vs LEAVE OUT vs MAKE CERTAIN vs NEXT TO vs
+     IN ADDITION — 10 word/sentence cards, sort by JOB, spell each.
+  3. MATCH-UP (Dominoes). Sentence-start tile ↔ homophone tile; chain ten;
+     each join read aloud and spelled.
+  4. STORY CHAIN, DOOR POLICY. "The club had a rule…" Each sentence uses
+     accept/except or beside/besides correctly; both spelled aloud. 10.
+
+WATCH FOR:
+  Except/accept blending in writing: drill the ex- = exit image; learners
+  who see the ex- door rarely confuse the pair again.
+
+THE GATE: cloze, 10 cold sentences. 9 of 10 opens M2.
+
+================================================================================
+
+MODULE G17 — SCHWA SHIFT PAIRS (Master Door)
+(M2 • drill: shift • Gate: 1.0)
+
+TERM BOARD:
+  SCHWA — the lazy vowel sound /uh/ that any vowel can make in an unstressed
+            beat: the a in a-gain, the o in lem-on.
+  STRESS — the beat you push harder when you say a word: DEf-inite vs
+            def-i-NI-tion.
+  PARTNER WORD — a longer family word whose stress SHOUTS the lazy vowel:
+            definite → definition, separate → separation.
+
+BARNABY'S TEACH:
+  "Meet the laziest sound in Honeywood: the schwa. /uh/. It's so lazy that
+  ANY vowel can wear its costume — a, e, i, o, u, all of them mumble /uh/
+  when nobody stresses them. Definite sounds like 'DEF-uh-nit.' Which vowel
+  said /uh/? Your ears can't tell! But every spy has a partner who knows
+  the truth. Say the family word: def-i-NI-tion! THERE it is — the i
+  shouts its name when the stress moves! Separate hides too — 'SEP-rit' —
+  but sep-ar-ATE-ion shows the a. The rule: never guess a lazy vowel.
+  Call its PARTNER, shift the stress, and the vowel confesses."
+
+WAYS TO TEACH IT:
+  1. SHIFT DRILL (native). 10 pairs: separate/separation, definite/
+     definition, medicine/medicinal, president/presidential, animal/
+     animate, company/companion, memory/memorial, general/generality,
+     interest/interesting, family/familiar. Say the everyday word, then the
+     partner with BIG stress, then spell.
+  2. MATCH-UP (Memory). Word ↔ partner cards face-down; match, shift-stress
+     aloud, spell.
+  3. WORD LADDER BY STRESS. Same family, three rungs: define→definite→
+     definition — learner marks which vowel changes costume at each rung.
+     Do three families.
+  4. LOOP (detective loop). For each of 10 words: (1) say it lazy, (2) say
+     the partner loud, (3) point to the confessed vowel, (4) spell it,
+     (5) write it blindfolded-from-memory the next day.
+
+WATCH FOR:
+  Guessing the lazy vowel by frequency ("definATE"): replace with the
+  partner ritual every single time — that IS the skill.
+
+THE GATE (Master, 1.0): 10 cold words, partner-word allowed but learner
+must say it unprompted. 10 of 10 earns the Master Bee badge.
+
+================================================================================
+
+MODULE G18 — GHOST SYLLABLES
+(M2 • drill: syll • Gate: 0.9)
+
+TERM BOARD:
+  GHOST SYLLABLE — a beat we say so fast it almost vanishes, but which stays
+            fully in the spelling: choc-late still spells choc-o-late.
+  FORMAL SYLLABLES — the full, slow pronunciation: ev-ery, dif-fer-ent,
+            in-ter-est-ing.
+  COMPRESSION — everyday speech squeezing beats together.
+
+BARNABY'S TEACH:
+  "Some syllables are GHOSTS. We say 'choc-late' — but the spelling is
+  choc-O-late. Where did the o go? It's a ghost: said so fast it fades from
+  your ears, but it never leaves the word! Ev-ery one of those beats is
+  still spelled: ev-er-y. Dif-fer-ent. In-ter-est-ing. The detective
+  ritual: say it like a robot — slow, formal, one beat per stomp — HEAR the
+  formal syllables, then spell every single one, ghosts included. Robots
+  never miss ghost syllables; neither do you, if you talk like a robot
+  first!"
+
+WAYS TO TEACH IT:
+  1. SYLL DRILL (native). Robot-say, then spell: chocolate, every,
+     different, interesting, camera (cam-er-a), vegetable, evening (ev-en-
+     ing), restaurant, comfortable, family. 10 words.
+  2. MATCH-UP (Dominoes). Casual-say tile ("choc-lit") ↔ formal-say tile
+     ("choc-o-late") ↔ spelling tile. Chain ten; each join stomped aloud.
+  3. CLAP & COUNT. Barnaby says the casual word; learner claps the FORMAL
+     count (cho-o-late = 3 claps) before spelling. 10 words.
+  4. STORY CHAIN, ROBOT DAY. Everyone must robot-say one ghost-syllable
+     word in their sentence; table verifies the full spelling. 10 sentences.
+
+WATCH FOR:
+  Spelling the casual form ("choclate," "intresting"): the robot ritual
+  before every write, no exceptions, until it becomes automatic.
+
+THE GATE: syll-drill, 10 cold words. 9 of 10 opens G19.
+
+================================================================================
+
+MODULE G19 — I BEFORE E & GREEK Y
+(M2 • drill: sort • Gate: 0.9)
+
+TERM BOARD:
+  I BEFORE E RULE — in a long /ē/ sound: piece, believe, niece.
+  EXCEPT AFTER C — when /ē/ follows c, flip it: ceiling, receive, deceive.
+  THE REBELS — words like seize, weird, foreign, height, neither: English
+            keeps a few genuine oddballs (flag them, don't excuse them).
+  GREEK Y — words from Greek that use y as the vowel saying /i/: myth, gym,
+            rhythm, system, hymn.
+
+BARNABY'S TEACH:
+  "Two clues on this door. First, the famous bee-law: I before E — piece,
+  believe, niece — EXCEPT after C — ceiling, receive, deceive! Say it as a
+  chant; it has saved a million spellers. Second, the Greek smuggler: some
+  words sailed here from Greece, and they smuggled in a letter y doing the
+  i's job: myth, gym, rhythm, system, hymn. When you hear a short /i/ and
+  the word feels old and strange — no i in sight — think: 'smuggled Greek
+  y!' Detectives sort by BOTH clues: the law, and the passport."
+
+WAYS TO TEACH IT:
+  1. SORT (four buckets). IE / EI-AFTER-C / REBELS / GREEK Y — words (12):
+     piece, believe, ceiling, receive, niece, deceive, perceive, weird,
+     foreign, height, myth, rhythm.
+  2. LETTER DEDUCTION. Give frame + one tile: "c-e-i-___-i-n-g" (ceiling);
+     "r-h-___-t-h-m" (rhythm). Learner reasons from the law. 10 words.
+  3. ODD ONE OUT. Which word breaks the i-before-e law? believe, niece,
+     receive, piec… trick: receive doesn't — it's after c. Sharpen with
+     rebel sets: weird, believe, niece, field. 10 rounds, rule said aloud.
+  4. CHANT LADDER. Chant the law while climbing a ladder of 10 words; each
+     rung the learner classifies: law, law, after-c flip, or rebel?
+
+WATCH FOR:
+  Believing the law has NO exceptions: the rebels (weird, seize, height)
+  are taught as named outlaws — "we keep a wanted poster, and the poster
+  makes them easy." Naming beats excusing.
+
+THE GATE: sort + spell, 10 cold words. 9 of 10 opens M3.
+Super Challenge S16 (words and meanings: G13+G14+G15+G16) unlocked earlier;
+S22 (suffix spelling: G19+G20+G21+G22) comes at the M3 gate.
+
+================================================================================
+--------------------------------------------------------------------------------
+UNIT 5 — MOUNTAIN CAMPS M3: suffix mechanics on the base word
+Modules G20–G25  |  Science stage: Syllables & Affixes → early Derivational
+--------------------------------------------------------------------------------
+
+MODULE G20 — DOUBLE IT! THE 1-1-1 RULE
+(M3 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  THE 1-1-1 RULE — if a word has ONE syllable, ONE vowel in the last beat,
+            and ONE final consonant, DOUBLE that consonant before a vowel
+            suffix: hop → hopping, run → running.
+  VOWEL SUFFIX — a suffix that begins with a vowel: -ing, -ed, -er, -est.
+  STRESS — the beat you push hardest. In longer words, check if the LAST
+            beat is stressed: refer → reFER → referring (double!);
+            offer → OFfer → offering (no double!).
+
+BARNABY'S TEACH:
+  "Detectives, meet the most useful checklist on the mountain — 1-1-1! Ask
+  three questions: Is it ONE syllable? Is there ONE vowel in that last
+  beat? Does it end in ONE consonant? Three yeses? Then DOUBLE the last
+  consonant before a vowel suffix: hop + ing = hopping — two p's hold the
+  vowel short! For longer words, one extra question: is the last beat the
+  STRESSED one? re-FER — yes! Double the r: referring. OF-fer — the stress
+  sits up front, so no doubling: offering. Tap the stress with your hand:
+  your hand KNOWS."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: hopping, running, stopped, biggest,
+     funnier, referring, begin→beginning, swim→swimmer, plan→planner,
+     forget→forgetting. Learner runs the 1-1-1 checklist ALOUD first.
+  2. WORD LADDER. One base, full family: hop→hopping→hopped→hopper; climb
+     three families (run, stop, begin) and check each rung with the rule.
+  3. STRESS TAP GAME. Barnaby says a two-syllable word; learner TAPS where
+     the stress sits (OF-fer vs re-FER), calls double/don't-double, then
+     spells the suffixed form. 10 rounds.
+  4. ODD ONE OUT. Sets like hopping/offering/hopping-family vs visiting/
+     listening — learner finds the no-double word and states WHY (stress
+     up front). 10 rounds.
+
+WATCH FOR:
+  * "hopping" vs "hoping" confusion is a FEATURE: hop-hopping vs hope-hoping
+    — magic e words drop the e INSTEAD of doubling (preview of G22).
+  * Doubling after unstressed beats ("offerring"): the tap test fixes it.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G21.
+
+================================================================================
+
+MODULE G21 — DO NOT DOUBLE
+(M3 • drill: sort • Gate: 0.9)
+
+TERM BOARD:
+  NO-DOUBLE CASE — the stress is NOT on the last beat, so the final
+            consonant stays single: offer → offering, visit → visiting.
+  STRESS TEST — tap the word; if the loud beat isn't last, don't double.
+  (The pair to G20: together they cover ALL consonant-before-suffix cases.)
+
+BARNABY'S TEACH:
+  "The 1-1-1 rule has a twin, and the twin is all about WHERE THE LOUD
+  BEAT LIVES. OF-fer — loud beat in FRONT — the r stays single: offering.
+  VI-sit — loud beat in front — visiting. O-PEN — opening. LIS-ten —
+  listened! But re-FER — loud beat at the END — the r doubles: referring!
+  So the whole case is one tap away: tap the word like a drum. Loud beat
+  up front? Don't double. Loud beat at the back? Double away. Detectives
+  who tap before they spell never guess again."
+
+WAYS TO TEACH IT:
+  1. SORT (two buckets). DOUBLE vs DON'T — words (12): hopping, offering,
+     running, visiting, stopped, opening, swimmer, listened, planner,
+     answered, beginning, happening. Each card: tap, classify, spell.
+  2. STRESS TAP RELAY. Teams alternate: Barnaby calls a base word
+     (refer/offer, begin/visit, occur/open); the runner taps, calls, writes
+     the -ing form on the board. Fast, loud, memorable. 10 words.
+  3. ODD ONE OUT. Sets mixing both: listened, beginning, answered,
+     beginning… find the word that does NOT match its neighbors' pattern,
+     justify with the tap. 10 rounds.
+  4. STORY CHAIN, DRUM BAND. Each sentence must contain one double-word and
+     one don't-double word; the table taps both before approving. 10
+     sentences.
+
+WATCH FOR:
+  Answered/listened over-doubling ("answeredd"): these end in -ed after an
+  unstressed beat — no double. Tap and see.
+
+THE GATE: sort + spell, 10 cold words. 9 of 10 opens G22.
+
+================================================================================
+
+MODULE G22 — DROP E OR KEEP E
+(M3 • drill: sort • Gate: 0.9)
+
+TERM BOARD:
+  VOWEL SUFFIX — begins with a vowel: -ing, -ed, -able, -y.
+  CONSONANT SUFFIX — begins with a consonant: -ful, -less, -ly, -ness, -ment.
+  DROP E RULE — before a VOWEL suffix, drop the silent e: make → making.
+  KEEP E RULE — before a CONSONANT suffix, keep the e: hope → hopeful.
+  SOFT-C/G EXCEPTION — keep the e before -able/-ous to keep c/g soft:
+            notice → noticeable, courage → courageous.
+
+BARNABY'S TEACH:
+  "Magic e has a job (remember the wizard from the Meadow?). So we ask:
+  what happens to the wizard when a suffix moves in next door? If the
+  suffix starts with a VOWEL, the wizard steps aside — the vowel already
+  does the work: make → making. If the suffix starts with a CONSONANT, the
+  wizard stays on duty: hope → hopeful — keep the e or the o gets lost!
+  One famous exception, and it's a KIND one: if the e protects a soft c or
+  g, it stays: notice → noticeable (keep the e, or the c turns hard —
+  not-ick-able? No thank you!). Two questions, every time: what does the
+  suffix start with? Is the e guarding a soft c/g?"
+
+WAYS TO TEACH IT:
+  1. SORT (three buckets). DROP E / KEEP E / SOFT GUARD (keep) — words
+     (12): making, hopeful, writing, careless, usable, safely, valuable,
+     lovely, noticeable, amusement, changeable, believable.
+  2. TRANSFORMATION CHAIN. Give base + suffix; learner writes the joined
+     word, then DEFENDS it with the two questions aloud. Bases: make, hope,
+     write, care, use, safe, value, love, notice, amuse, change, believe.
+  3. WORD LADDER. One base, both branches: change → changing (drop) /
+     changeable (soft guard). Three bases, two branches each, six rungs,
+     rule spoken at every fork.
+  4. ODD ONE OUT. Sets: lovable, movable, notable, reversible — why do
+     these ALL keep e? (soft g/c guard + -able). Contrast with making,
+     loving, caring. 10 rounds.
+
+WATCH FOR:
+  "hopeing," "makeing": the drop-e rule unlearned. And "careing": dropped
+  where it should stay? No — care + ing drops; care + less keeps. The two
+  questions are the whole cure.
+
+THE GATE: sort + spell, 10 cold words. 9 of 10 opens G23.
+
+================================================================================
+
+MODULE G23 — Y TO I
+(M3 • drill: sort • Gate: 0.9)
+
+TERM BOARD:
+  Y TO I RULE — before a CONSONANT suffix, change y to i: happy → happiness,
+            carry → carried.
+  KEEP Y CASE 1 — the suffix starts with i: keep the y (no double i):
+            carry → carrying.
+  KEEP Y CASE 2 — before -ly and -ness on one-syllable words: dry → dryly,
+            dry → dryness. (Says the -ily trap: happily HAS the i, dryly
+            does not.)
+
+BARNABY'S TEACH:
+  "Y is a flexible letter — it loves to dress up. Before a consonant
+  suffix, y changes into i: happ-y + ness → happiness, carr-y + ed →
+  carried. But! Two famous keep-y laws. First: if the suffix starts with
+  i itself, y stays — you can't have two i's holding wings: carry +
+  ing = carrying (never carriiing — that's silly even for bees!). Second:
+  on short one-syllable words like dry, shy, sly, y is stubborn and stays:
+  dryly, shyly, dryness. Detective flow: what does the suffix start with?
+  Is the word a short stubborn one? Then choose: change or keep."
+
+WAYS TO TEACH IT:
+  1. SORT (three buckets). CHANGE TO I / KEEP Y (+i suffix) / STUBBORN
+     SHORT Y — words (12): happiness, carrying, easily, worrying, carried,
+     dryness, beautiful, shyly, tried, funnier, reliable, loneliness.
+  2. WORD LADDER. One base, three rungs: happy → happier → happiest →
+     happily; carry → carries → carried → carrying. Rule spoken at each
+     fork. Four families.
+  3. ODD ONE OUT. dryly/softly/badly/slyly (why does dryly keep y but
+     easily change? one syllable vs. two!) — 10 rounds, justified aloud.
+  4. MATCH-UP (Go Fish). Base cards ↔ suffixed cards: "Do you have
+     happiness?" Pair-keeper spells it and explains the choice.
+
+WATCH FOR:
+  * "carryed," "happyness": the change-law unlearned — drill the fork
+    question first.
+  * "carryied": the no-two-i's law. Chant: "i and i can't hold wings."
+
+THE GATE: sort + spell, 10 cold words. 9 of 10 opens G24.
+
+================================================================================
+
+MODULE G24 — -ABLE OR -IBLE (Master Door)
+(M3 • drill: sort • Gate: 1.0)
+
+TERM BOARD:
+  -ABLE — used when the base is a REAL, standalone English word: comfort →
+            comfortable, enjoy → enjoyable.
+  -IBLE — used when the base is a BOUND Latin root — it can't stand alone:
+            vis (see) → visible, poss (be able) → possible.
+  BOUND ROOT — a meaning piece that carries a root's sense but is not a word
+            by itself (vis, aud, ed, cred).
+
+BARNABY'S TEACH:
+  "Two endings, one test. If you can chop the ending off and a REAL WORD is
+  left standing, it's -able: comfort + able — comfort is a word! enjoy +
+  able — enjoy is a word! But if the leftovers aren't an English word —
+  if they're a Latin root wearing no coat — it's -ible: vis-ible. Is 'vis'
+  a word? No! It's Latin for 'see,' a root without a coat — so ible!
+  aud-ible, poss-ible, ed-ible — all bare roots. The test takes five
+  seconds, works most of the time, and turns a guessing game into a
+  detective case. Say the base. Is it a word? Able. Is it a bare root?
+  Ible."
+
+WAYS TO TEACH IT:
+  1. SORT (two buckets + reason button). Words (12): comfortable, visible,
+     enjoyable, possible, changeable, terrible, acceptable, responsible,
+     advisable, edible, predictable, audible. Every card: chop, test,
+     choose, JUSTIFY.
+  2. AUTOPSY. Split five -ible words and name the bare Latin root and its
+     meaning: vis (see), aud (hear), cred (believe), ed (eat), poss (be
+     able). Then BUILD one new word per root.
+  3. LETTER DEDUCTION. Frames: "comfort___" vs "vis___" — learner must say
+     the base test BEFORE filling the last tiles. 10 frames.
+  4. MATCH-UP (Memory). Root/base cards ↔ full word cards; keeper spells
+     and justifies. 10 pairs.
+
+WATCH FOR:
+  Over-trusting sound (both endings say /uh-bul/): this is precisely the
+  case where ears fail and structure decides — the base test is the
+  lesson, so never let a right answer pass without its reason.
+
+THE GATE (Master, 1.0): 10 cold words; every answer needs the spoken
+reason. 10 of 10 earns the Suffix Master badge.
+
+================================================================================
+
+MODULE G25 — -ANCE OR -ENCE
+(M3 • drill: sort • Gate: 0.9)
+
+TERM BOARD:
+  -ANCE — when the base is a standalone word: perform → performance,
+            assist → assistance, attend → attendance.
+  -ENCE — when the base is a bound Latin root: depend → dependence,
+            exist → existence (exist- is worn but -ence pattern holds),
+            refer → reference, differ → difference.
+  (Sound is NO help: both say /uhns/. Structure decides, as in G24.)
+
+BARNABY'S TEACH:
+  "The -able/-ible test just got a sibling! Same five-second case: chop the
+  ending off. A real word left standing? Take -ANCE: perform-ance, assist-
+  ance, attend-ance. Only a bare Latin root? Take -ENCE: depend-ence,
+  refer-ence, differ-ence, exist-ence. Both endings mumble /uhns/ — your
+  ears can't save you here, detectives. But your base test can. Perform is
+  a word — ance! Depend is a root wearing no coat — ence! Watch for
+  patient/silence: true outlaws who come from French — we name them on the
+  wanted poster, like the i-before-e rebels."
+
+WAYS TO TEACH IT:
+  1. SORT (two buckets + reason). Words (12): performance, independence,
+     acceptance, existence, assistance, difference, relevance, patience,
+     endurance, silence, attendance, reference.
+  2. AUTOPSY. Split and root-name: depend (hang from), refer (carry back),
+     differ (carry apart), exist (stand out). Build one new word per root
+     on the matrix.
+  3. ODD ONE OUT. Sets: performance, assistance, attendance, patience —
+     which one breaks the standalone rule, and why is it still right?
+     (French outlaw.) 10 rounds.
+  4. MATCH-UP (Go Fish). Base cards ↔ ending cards: "Do you have -ence?"
+     Pair-keeper spells, chops, and justifies.
+
+WATCH FOR:
+  Guessing by frequency instead of testing: require the chop-test aloud on
+  every card, right or wrong — the reason is the curriculum.
+
+THE GATE: sort + spell, 10 cold words. 9 of 10 opens M4.
+Super Challenge S28 (roots: G25+G26+G27+G28) unlocks at the M4 gate.
+
+================================================================================
+--------------------------------------------------------------------------------
+UNIT 6 — MOUNTAIN CAMPS M4 (roots) and M5 (Greek): the meaning engine
+Modules G26–G33  |  Science stage: Derivational Relations
+--------------------------------------------------------------------------------
+
+MODULE G26 — CHAMELEON PREFIXES
+(M4 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  CHAMELEON PREFIX — a prefix whose last letter changes to match the base:
+            in- becomes im- before p/b/m; ad- becomes ac-, af-, ag-, ap-;
+            con- becomes com-, col-, cor-.
+  ASSIMILATION (grown-up name) — the prefix 'wearing the same color' as the
+            base, for smooth saying.
+  TRUE PREFIX — the meaning piece hiding under the disguise: impossible
+            really is in- + possible.
+
+BARNABY'S TEACH:
+  "Some prefixes are chameleons! In- normally means 'not' — but before a p
+  it changes color to match: im-possible. Before an f, ad- becomes af-
+  fect. Before an l, con- becomes col-lect. The prefix didn't change
+  MEANING — only its costume. Detective work: when you meet a long word,
+  strip the chameleon's paint: im-possible → in + possible. af-fect → ad +
+  fect. col-lect → con + lect. Find the TRUE prefix hiding inside, and the
+  spelling stops being scary — it's just two pieces standing together."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: impossible, impatient, attract,
+     accept, collect, correct, import, apply, arrive, infect. Learner
+     strips the paint aloud: "im = in!" before spelling.
+  2. AUTOPSY. Split six words into true prefix + base, name each meaning:
+     impossible (not + possible), attract (to + pull), collect (together +
+     gather), accept (to + take), correct (with + right), import (in +
+     carry).
+  3. MATCH-UP (Dominoes). Chameleon tiles (im, ac, col, af, ap, cor) ↔
+     base tiles (possible, cept, lect, fect, ply, rive); chain ten; each
+     join renamed to its true prefix.
+  4. ODD ONE OUT. Which word's first letters are NOT a prefix? import,
+     imply, important, impulse — discuss: im- in all? or is one just… im?
+     10 rounds of paint-stripping.
+
+WATCH FOR:
+  Assuming every m/p start is a chameleon (mix, milk): the true-prefix
+  must carry the prefix's MEANING; no meaning, no chameleon.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G27.
+
+================================================================================
+
+MODULE G27 — ROOT: SPECT (look)
+(M4 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  ROOT — the core meaning piece of a family of words: spect = look.
+  DERIVATIVE — a word built on the root: inspector = one who looks in.
+
+BARNABY'S TEACH:
+  "Spect means LOOK. Once you own that root, you own a whole family!
+  In-spect: look IN. Re-spect: look AGAIN (at someone worth a second
+  look). Pro-spect: look FORWARD. Per-spect-ive: look THROUGH. In-spect-or:
+  one who looks in. Every member of the family wears spect like a
+  name-tag, and the tag never changes its spelling. Whenever a spect-word
+  trips you, re-teach yourself the root: spect = look — then rebuild the
+  word piece by piece and spell the tag exactly."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: inspect, respect, prospect, spectacle,
+     spectator, suspect, perspective, inspect (revisit), spectacular,
+     respectfully. Root said aloud, then word spelled.
+  2. WORD TREE. Write SPECT in a circle; grow branches for each prefix
+     with meanings; add one NEW branch of your own and define it.
+  3. MATCH-UP (Go Fish). Prefix cards ↔ base+ending cards: "Do you have
+     'look again'?" → re + spect. Keeper spells and defines.
+  4. STORY CHAIN, DETECTIVE AGENCY. Each sentence must use one spect-word;
+     the speaker must say what the 'looking' is in their sentence. 10
+     sentences.
+
+WATCH FOR:
+  "insparation"-style drift (spect ↔ spic): contrast pairs — inspect/
+  respect (spect) vs. suspicious (spic, also look) — same root family,
+  different spelling costume; name both.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G28.
+
+================================================================================
+
+MODULE G28 — ROOT: STRUCT (build)
+(M4 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  STRUCT = BUILD: construct = build together, destruction = the act of
+            un-building, instruction = building knowledge in.
+
+BARNABY'S TEACH:
+  "Struct means BUILD. Con-struct: build TOGETHER. De-struct-ion: UN-build
+  — destruction is just the act of un-building! In-struct: build IN —
+  that's what teaching is, building knowledge inside someone. Re-con-
+  struct: build AGAIN. See how the prefix steers the building? The root is
+  the engine, the prefix is the steering wheel. Spell the engine exactly —
+  s-t-r-u-c-t — every single time, and let the prefixes steer."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: construct, destruction, instruction,
+     reconstruct, structure, instructor, infrastructure, obstruct, construct
+     (revisit), constructive.
+  2. WORD TREE (STRUCT). Branches: con-, de-, in-, re-, ob-; learner adds
+     one new word per branch and a one-line meaning.
+  3. BUILD/UNBUILD GAME (act it). One player acts "build" (construct) or
+     "knock down" (destruction); guessers name AND spell the word,
+     prefix meaning included.
+  4. MATRIX. A word matrix with struct in the center, prefixes on the left
+     (con, de, in, re, ob), suffixes on the right (-ion, -or, -ure, -ive);
+     build every legal combination, spell each.
+
+WATCH FOR:
+  "strucktion" — sound guess: chant the engine: "s-t-r-u-c-t, build!"
+  The engine never changes its letters.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G29.
+
+================================================================================
+
+MODULE G29 — ROOTS: DICT & PORT (say / carry)
+(M4 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  DICT = SAY: dictate (say aloud), predict (say BEFORE), dictionary (a
+            place of 'says').
+  PORT = CARRY: transport (carry across), import (carry in), export (carry
+            out), portable (able to be carried).
+
+BARNABY'S TEACH:
+  "Two roots today, detectives, and they travel everywhere. DICT means SAY:
+  a dictionary is a big book of 'says'; to predict is to say something
+  BEFORE it happens — pre = before! PORT means CARRY: transport carries
+  ACROSS the land; import carries IN; export carries OUT; something
+  portable can be carried. Two engines, six directions — prefixes steer,
+  engines spell: d-i-c-t, p-o-r-t."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: dictate, predict, dictionary, verdict,
+     contradict, transport, import, export, portable, porter.
+  2. DOUBLE WORD TREE. Two circles (DICT, PORT), five branches each;
+     one new coined word per tree, defined.
+  3. DIRECTION GAME (act it). "The train carries across the country!" —
+     transport. Act or gesture the direction; guessers name and spell.
+  4. ODD ONE OUT. Which word hides DICT? predict, verdict, dictate,
+     picture (picture hides pict = paint, not dict!). 10 rounds.
+
+WATCH FOR:
+  Port/pot/pat mixing (transport, potato, patient): root-first decoding —
+  find the engine, THEN the steering.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G30.
+
+================================================================================
+
+MODULE G30 — ROOTS: TRACT & RUPT (pull / break)
+(M4 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  TRACT = PULL: attract (pull TO), extract (pull OUT), subtract (pull
+            UNDER/away), tractor (the machine that pulls).
+  RUPT = BREAK: erupt (break OUT), interrupt (break BETWEEN), bankrupt
+            (broken bench/bank), rupture (a break).
+
+BARNABY'S TEACH:
+  "TRACT means PULL. At-tract: pulled TO — like iron to a magnet! Ex-tract:
+  pulled OUT — a tooth! Sub-tract: pulled AWAY. A tractor literally pulls
+  the plow. RUPT means BREAK. E-rupt: break OUT — a volcano! Inter-rupt:
+  break BETWEEN someone's words — that's why it's rude, you literally
+  break in between! Bank-rupt: the bench is broken — Roman bankers worked
+  on benches! Two engines, all force and drama — spell the engine,
+  s-t-r-a-c-t… careful, detectives: TRACT has no c after the t! And
+  r-u-p-t."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: attract, extract, subtract, tractor,
+     contract, erupt, interrupt, rupture, bankrupt, disruption.
+  2. FORCE CHARADES (act it). Act "pulling out" (extract), "magnet pull"
+     (attract), "volcano" (erupt), "cutting in" (interrupt). Spell to score.
+  3. DIRECTION WORD TREE. Two trees (TRACT, RUPT), branches labeled with
+     the DIRECTION of pull/break (to, out, away, under / out, between);
+     one new coined word each.
+  4. MATCH-UP (Go Fish). Prefix cards ↔ root+suffix cards; keeper spells,
+     defines, and states the direction.
+
+WATCH FOR:
+  tract/trac and rupt/rup misspellings: engine chant — "TRACT pulls with a
+  C-T at the end; RUPT breaks with a P-T."
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G31.
+
+================================================================================
+
+MODULE G31 — ROOT POWER MIXER
+(M4 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  FORM = SHAPE: reform (shape again), uniform (one shape), inform (shape
+            knowledge in).
+  JECT = THROW: eject (throw out), inject (throw in), reject (throw back).
+  MIT/MISS = SEND: transmit (send across), submit (send under), mission (a
+            sending).
+  CED/CESS = GO: proceed (go forward), recede (go back), succeed (go
+            under/next in line — and win!).
+
+BARNABY'S TEACH:
+  "The Root Power Mixer — four engines at once! FORM shapes: re-form shapes
+  AGAIN; uniform is ONE shape for all. JECT throws: e-ject throws OUT;
+  in-ject throws IN; re-ject throws BACK. MIT and MISS both send: trans-
+mit sends ACROSS; a mission is a sending. CED and CESS both go: pro-ceed
+  goes FORWARD; re-cede goes BACK; suc-ceed goes all the way UP — and
+  wins! Split every word into meaning pieces FIRST, then spell: pieces
+  first, spelling second, always."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: reform, uniform, eject, inject,
+     transmit, mission, proceed, recede, succeed, reject.
+  2. MATRIX POWER ROUND. Four roots in the center (form, ject, mit/miss,
+     ced/cess), prefixes around; build and spell every legal combination —
+     at least 12 new words.
+  3. SORT BY MEANING (Connections-style). 16 words, 4 hidden families by
+     root; find the families, name each engine, spell each word.
+  4. ODD ONE OUT. Which word hides a DIFFERENT root? transmit, mission,
+     dismiss, missile (missile = a thing SENT — all four are mit/miss!
+     Craft sets with one genuine intruder, e.g. mist.) 10 rounds.
+
+WATCH FOR:
+  Miss/miss confusion (mission vs. miss the bus): root-meaning check — is
+  it the SENDING miss or the verb miss? Meaning decides.
+
+THE GATE: hear-drill + one matrix build, 10 cold words. 9 of 10 opens M5.
+
+================================================================================
+
+MODULE G32 — GREEK BUILDERS
+(M5 • drill: matrix • Gate: 0.9)
+
+TERM BOARD:
+  GREEK ROOTS — bio (life), geo (earth), tele (far), photo (light),
+            phon (sound), graph (write/draw), scope (look).
+  LINKER -O- — Greek roots join with an o: tele + o + phone; bio + o +
+            graphy.
+  COMBINING FORM — a root that links up to build new words.
+
+BARNABY'S TEACH:
+  "Welcome to Greece, detectives — the land of word machines! Greek roots
+  LINK with a little -o- glue: tele (far) + phone (sound) = telephone!
+  Bio (life) + graphy (writing) = biography — writing about a life! Geo +
+  graphy = geography, writing about the earth. Photo + graph = photograph,
+  light-writing! Micro + scope = a tool to look at small things; peri +
+  scope = a tool to look AROUND. Once you know the pieces, you can BUILD
+  words nobody taught you — that's the power of Greek!"
+
+WAYS TO TEACH IT:
+  1. MATRIX (native). Greek roots on the left (bio, geo, tele, photo, phon,
+     micro, auto, peri), right-hand parts on top (graph, graphy, scope,
+     phone, logy); build every legal word, spell each, say each meaning.
+  2. WORD MACHINE GAME. Give two roots; teams race to build a REAL word
+     and define it (tele + scope; auto + graph; photo + graphy). 10 rounds.
+  3. HEAR & SPELL (drill). 10 words: biology, biography, geology,
+     telephone, telescope, photograph, microphone, symphony, autograph,
+     periscope.
+  4. STORY CHAIN, INVENTOR'S FAIR. Each player invents one NEW Greek word
+     (bio + scope = a life-looker!), defines it, and spells it by the -o-
+     glue law. 10 inventions.
+
+WATCH FOR:
+  Dropping the linker o ("telephone" is fine but "photgraph" is not): the
+  glue rule — check the joint.
+
+THE GATE: matrix + hear, 10 cold words. 9 of 10 opens G33.
+
+================================================================================
+
+MODULE G33 — GREEK SOUNDS
+(M5 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  GREEK PH — says /f/: dolphin, elephant, phone, graph.
+  GREEK CH — says /k/: chorus, school, scheme, echo.
+  SILENT P — Greek words with ps- or pn- keep a silent p: psalm, pneumonia.
+  SMUGGLED SPELLING — a spelling kept from the word's home language.
+
+BARNABY'S TEACH:
+  "Greek words smuggled their OWN letters into English, and the smuggled
+  letters make sounds we don't expect! Ph says /f/ — dolphin, elephant,
+  phone. Ch says /k/ — chorus, school, echo! And some Greek words keep a
+  totally silent p: psalm, pneumonia — the p is a fossil from Greece; we
+  spell the fossil even though we can't hear it. When you hear /f/ and no
+  f makes sense, ask: is this word from Greece? Then spell it the Greek
+  way — ph! Detectives spell the STORY, not just the sound."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: dolphin, elephant, phone, graph,
+     chorus, school, echo, scheme, psalm, pneumonia.
+  2. SORT (three buckets). PH=/F/ / CH=/K/ / SILENT P — words (10): dolphin,
+     chorus, psalm, phone, school, pneumonia, elephant, echo, graph, scheme.
+  3. ODD ONE OUT. Which word is NOT Greek-sounding? phone, graph, dolphin,
+     fish (fish is Anglo-Saxon — ph would be wrong here!). 10 rounds.
+  4. STORY CHAIN, GREEK DAY. Each sentence uses one Greek-sound word; the
+     speaker must say the smuggled sound rule aloud. 10 sentences.
+
+WATCH FOR:
+  "fone," "skool": when a sound has two possible spellings, origin is the
+  tiebreaker — "which country does this word come from?" is a legitimate
+  spelling question from now on.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens M6.
+
+================================================================================
+--------------------------------------------------------------------------------
+UNIT 7 — MOUNTAIN CAMPS M6 (borrowed words) and M7 (mastery): word histories
+Modules G34–G39  |  Science stage: Derivational Relations → expert
+--------------------------------------------------------------------------------
+
+MODULE G34 — FRENCH WORDS
+(M6 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  BORROWED WORD (LOANWORD) — a word English took from another language,
+            keeping its original spelling.
+  FRENCH CH — says /sh/: chef, machine, chassis.
+  FRENCH EAU — says /ō/: bureau, plateau.
+  FRENCH -QUE — says /k/: antique, unique, critique.
+  FRENCH -ET — final t is silent: ballet, bouquet, beret.
+
+BARNABY'S TEACH:
+  "These words walked over from France and kept their French clothes — we
+  didn't change a thread! Ch says /sh/: chef, machine. Eau says /ō/:
+  bureau, plateau — remember eau by picturing 'eau, so pretty!' -que says
+  /k/: antique, unique, critique. And many French words end with a SILENT
+  t: ballet, bouquet — the t wears a beret and says nothing. When you hear
+  /sh/ in a fancy word, or /ō/ spelled strangely, or a silent t at the
+  end — check the passport. France!"
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: chef, machine, ballet, antique,
+     bureau, unique, bouquet, plateau, chute, critique.
+  2. SORT (passport buckets). FRENCH / GREEK / ANGLO-SAXON — words (10):
+     chef, phone, ship, ballet, dolphin, wish, bureau, chorus, bread,
+     critique. Origin explains the spelling.
+  3. ODD ONE OUT. Which word does NOT follow the French pattern? machine,
+     chef, chassis, church (church ch = /ch/, Anglo-Saxon!). 10 rounds.
+  4. STORY CHAIN, FRENCH CAFÉ. Each sentence uses one French word and one
+     fact about its spelling ("the t in ballet is silent, like a beret!").
+     10 sentences.
+
+WATCH FOR:
+  "ballay," "shef": teach reverse-listening — hear /sh/ + fancy context →
+  consider ch; hear /k/ + elegant ending → consider -que.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G35.
+
+================================================================================
+
+MODULE G35 — SILENT LETTERS
+(M6 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  SILENT LETTER — a letter still spelled but no longer pronounced: the k in
+            know, the w in write, the g in sign, the b in debt.
+  FOSSIL LETTER — Barnaby's name for it: the letter USED to be spoken;
+            history fossilized it into the spelling.
+  RELATED WORD — a family word where the fossil wakes up: sign → signal
+            (the g sounds again!), know → knowledge.
+
+BARNABY'S TEACH:
+  "Some letters are FOSSILS. Hundreds of years ago, people SAID the k in
+  know — kuh-now! — and the g in sign. We stopped saying them, but the
+  spelling kept the fossil, because fossils tell us where words came from.
+  And here's the magic: the fossil can WAKE UP in a family word! Sign is
+  silent-g… but SIG-nal? The g speaks again! Debt, doubt, receipt — all
+  wear fossils from Latin. Detectives never ask 'why is that letter
+  there?' without digging: find the family word where it wakes, and the
+  fossil becomes your friend."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: know, write, sign, debt, doubt,
+     receipt, knee, wrinkle, design, castle.
+  2. FOSSIL DIG (match-up). Silent-word card ↔ its wake-up word:
+     sign/signal, know/knowledge, bomb/bombard, crumb/crumble, resign/
+     resignation. Match, say the woken sound, spell both.
+  3. LETTER DEDUCTION. Hangman with fossil words; Barnaby marks the fossil
+     slot with a tiny skull icon; the learner must name a wake-up word to
+     claim a fossil guess. 10 words.
+  4. STORY CHAIN, MUSEUM DAY. Each sentence uses one fossil word and one
+     wake-up word. 10 sentences.
+
+WATCH FOR:
+  Random silent-letter guessing: no fossil without a story — require the
+  wake-up word or the origin before accepting a spelling.
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G36.
+
+================================================================================
+
+MODULE G36 — EPONYMS (words that are people's names)
+(M6 • drill: hear • Gate: 0.9)
+
+TERM BOARD:
+  EPONYM — a word made from a person's name: boycott (Captain Boycott),
+            sandwich (the Earl of Sandwich), volt (Alessandro Volta).
+
+BARNABY'S TEACH:
+  "Some words ARE people! A sandwich is named after the Earl of Sandwich —
+  an English lord who didn't want to leave his card game to eat, so he
+  asked for meat between bread! A boycott is named after Captain Boycott,
+  a landlord so mean that a whole town refused to deal with him. The
+  spelling secret: spell the PERSON'S NAME first, then the ending —
+  Boycott has two t's because the captain's name does! Sandwich keeps its
+  full name plus the es. When you meet an eponym, find the person inside
+  and spell them respectfully."
+
+WAYS TO TEACH IT:
+  1. HEAR & SPELL (drill). 10 words: boycott, sandwich, volt, watt, pasteur
+     (pasteurize), Wellies (Wellington boots), sideburns (Burns!), silhouette,
+     saxophone (Adolphe Sax), mesmerize (Dr. Mesmer).
+  2. STORY TEACH (autopsy-lite). One minute of story per eponym, THEN spell
+     — the story is the anchor (like G0's pictures, but true!).
+  3. MATCH-UP (Memory). Person card ↔ word card ("Captain Boycott" ↔
+     boycott); keeper spells the word saying the name inside it.
+  4. DRAW IT (Pictionary). Draw the person or the invention; guessers name
+     and spell the eponym. 10 rounds.
+
+WATCH FOR:
+  "boykot," "sandwhich": the name-anchor cures both — the captain spells
+  his own name, and the Earl of SANDWICH was no which!
+
+THE GATE: hear-drill, 10 cold words. 9 of 10 opens G37.
+
+================================================================================
+
+MODULE G37 — WORD AUTOPSIES (words that hide stories)
+(M6 • drill: autopsy • Gate: 0.9)
+
+TERM BOARD:
+  WORD AUTOPSY — carefully opening a word into its meaningful parts to see
+            its story: disaster = dis (bad) + aster (star) — literally, a
+            BAD STAR.
+  MORPHEME — the smallest piece of a word that carries meaning.
+
+BARNABY'S TEACH:
+  "Time for the autopsy table, detectives! Try the word first, cold. Then
+  we open it up and read its story. COM-PANION: com = with, pan = bread —
+  someone you share bread with! (Latin bread-sharing — that's a friend.)
+  SALARY: Roman soldiers were paid in salt — sal! Dis-aster: a bad star
+  — the ancients blamed falling stars! Mus-cle: mus = little mouse — a
+  muscle moving under skin looks like a little mouse! Break-fast: the meal
+  that BREAKS your fast. Once you know the story, the spelling is the
+  story's dress — and dresses you've seen are dresses you can spell."
+
+WAYS TO TEACH IT:
+  1. AUTOPSY (native). Cold attempt, then dissection with story:
+     disaster, muscle, salary, companion, daisy (day's eye!), bonfire
+     (bone fire), breakfast, Wednesday (Woden's day), February (Februa,
+     Roman purification), malaria (bad air), hippopotamus (river horse),
+     somnambulist (sleep-walker), television (far-seeing). 10 per session.
+  2. STORY CHAIN. Each player tells one autopsy story in their own words,
+     then spells the word from the story, not from memory of letters.
+  3. DRAW IT. Sketch the literal story (a river horse for hippopotamus);
+     table guesses the word and spells it.
+  4. MATCH-UP (Go Fish). Meaning-part cards (bad star, river horse, little
+     mouse) ↔ word cards; keeper spells and retells the story.
+
+WATCH FOR:
+  Story without spelling: the story is the anchor, but the mapped spelling
+  is the goal — always close the loop: story → say → spell.
+
+THE GATE: autopsy + cold spell of 10 dissected words. 9 of 10 opens M7.
+
+================================================================================
+
+MODULE G38 — WORD FAMILIES (the detective loop)
+(M7 • drill: loop • Gate: 0.9)
+
+TERM BOARD:
+  WORD FAMILY — a base word and all its derived forms, taught as one
+            bundle: hop, hopping, hopped, hopper.
+  THE LOOP — (1) interrogate the base (meaning, origin, syllables,
+            sentence); (2) apply the family rules (double? drop e? y to i?);
+            (3) spell every member; (4) re-loop on misses.
+  BUNDLE RULE — one bundle, one review item: master the stem and the rule,
+            and every member follows.
+
+BARNABY'S TEACH:
+  "Words travel in FAMILIES, detectives! Crack the stem and the rule, and
+  every family member follows. Here's the loop: take the family hop /
+  hopping / hopped. Interrogate the base: what does hop mean? One syllable?
+  One vowel, one final consonant? YES — 1-1-1! So double the p: hopping,
+  hopped. Now take the family separate: is the lazy vowel a problem?
+  Call the partner — separation shouts the a! Then spell all three
+  members. The loop runs: interrogate → rule → spell → check. One bundle
+  at a time. When the loop runs smoothly, you're not memorizing words —
+  you're mastering families."
+
+WAYS TO TEACH IT:
+  1. LOOP (native). Full four-step loop on 8 bundles: hop (1-1-1),
+     separate (partner word), sign (fossil wakes: signature), carry
+     (y-to-i), refer (stress double), happy (y-to-i), notice (soft guard),
+     occur (stress double). Miss any member? The whole bundle is the
+     review item next day.
+  2. FAMILY TREE SORT. Eight base cards in the center; derived forms on
+     branches; the learner writes the RULE at each fork.
+  3. MATCH-UP (Go Fish). "Do you have a member of the refer family?" —
+     asking by family teaches the bundling habit itself.
+  4. LOOP RELAY. Teams race one bundle each: interrogate aloud (15 sec),
+     rule spoken, all members spelled on the board. Judges award honey
+     drops for reasons, not just right answers.
+
+WATCH FOR:
+  Word-by-word memorizing (knows "hopping" but not "hopped"): force the
+  whole-bundle rule — no member is 'known' until all members are spelled.
+
+THE GATE: loop on 10 bundles, 9 of 10 fully-spelled families opens G39.
+
+================================================================================
+
+MODULE G39 — PATTERN SORTS (sort by what you SEE)
+(M7 • drill: sort • Gate: 0.9)
+
+TERM BOARD:
+  SPELLING PATTERN — the letters words SHARE, even when they sound
+            different: tough, though, thought, through all share ough —
+            and sound completely different!
+  SORT BY SIGHT — grouping words by the pattern you SEE, not only the
+            sound you hear (the mature speller's move).
+  HOMOGRAPH TRAP — same letters, different sounds: read (now) vs. read
+            (past); live (verb) vs. live (adjective).
+
+BARNABY'S TEACH:
+  "Final detective skill of the mountain: sort by what you SEE. Listen:
+  tough, though, thought, through. Same letters — ough! — four different
+  sounds! English words are friends by their LETTERS, not always by their
+  SOUNDS. Piece, receive, ceiling — all hide i-e or e-i. Bread, break,
+  heart — all wear 'ea' doing three jobs. Your job as a Master Detective:
+  when a new word appears, don't just listen — LOOK. Which club does it
+  belong to? The -ough club? The -eam club? Then the pattern's members
+  help you spell the newcomer."
+
+WAYS TO TEACH IT:
+  1. SORT (native). By pattern buckets: -ough (tough, though, thought,
+     through, rough, cough), -eam/-ead (bread, break, heart, team, head),
+     ie/ei (piece, receive, ceiling, believe, niece). 21 words.
+  2. CLUSTER SPOT. A grid seeded with one pattern family hidden among
+     decoys: find every ough-word in 3 minutes, then rank them by sound.
+  3. HOMOGRAPH TRAP (act it). Sentence cards force the right pronunciation:
+     "I read that book yesterday." Act it; say it; spell it; name the twin.
+  4. ODD ONE OUT. Which word does NOT belong by LETTERS? tough, cough,
+     though, rough-sounding bough… or by SOUND? 10 rounds, both lenses.
+
+WATCH FOR:
+  Sound-only sorting persisting too long: mature spellers sort by sight;
+  practice the LOOK first, hear second order on every card.
+
+THE GATE: sort + spell, 10 cold words. 9 of 10 opens… THE GREAT HIVE.
+
+================================================================================
+
+MODULE G40 — THE GREAT HIVE BEE (BOSS)
+(Node BOSS • drill: boss • Gate: 0.8 of a HARDER list — the crown)
+
+TERM BOARD:
+  THE GREAT HIVE BEE — the final cold challenge of the whole trail.
+  INTERROGATIONS — the four questions asked of every word before spelling:
+            meaning, origin, syllables, sentence.
+  MASTER DETECTIVE — the rank you earn by passing.
+
+BARNABY'S TEACH:
+  "This is it, detectives. The Great Hive. No hints. No buckets. No
+  partner words unless YOU call them. Every word gets the full
+  interrogation — what does it mean? where is it from? clap its
+  syllables? say it in a sentence? — and then you spell it COLD, with
+  nothing but your mapped memory and everything the trail taught you:
+  syllable rooms, vowel teams, bossy r, magic wizards, bodyguards, floss
+  guards, helper letters, softening squads, chameleon prefixes, engines
+  and roots, ghost syllables, fossil letters, passports and eponyms. Crack
+  these words and you are a MASTER DETECTIVE of Honeywood — and no word,
+  anywhere, will ever wear a disguise you can't see through. Buzz-buzz.
+  Wings up. Begin."
+
+HOW IT RUNS:
+  * Audio only; 20 words drawn cold from ALL modules, weighted toward the
+    learner's historical misses.
+  * Full four interrogations spoken aloud before each spelling (the
+    interrogation IS part of the score).
+  * Missed words become one new bundle each, re-looped the next day, then
+    re-beed in a mini round of 5.
+  * Passing opens the HONOR ROUNDS: Super Challenges on demand, forever.
+
+WATCH FOR:
+  Speed over interrogation: the four questions are not decoration — they
+  are the method itself. Slow is the new fast.
+
+================================================================================
+================================================================================
+PART 7 — SUPER CHALLENGES (honey-jar rewards)
+================================================================================
+
+Super Challenges unlock after the named module and mix words ONLY from the
+modules they list. They are scored like Gates (0.9) and pay double honey
+drops. Run them as celebrations, not tests: Barnaby hosts, the learner is
+the guest detective.
+
+S5  — SUPER CHALLENGE: MEADOW SOUNDS      (unlocks after G5)
+  Combines G2 + G3 + G4 + G5: vowel teams, bossy r, digraphs/blends,
+  magic e. 10 words drawn cold across the four buckets; the learner names
+  WHICH pattern each word uses before spelling. (Example mix: train, corn,
+  branch, invite, boat, bird, splash, mistake, turn, leaf.)
+
+S11 — SUPER CHALLENGE: SPELLING PATTERNS  (unlocks after G11)
+  Combines G8 + G9 + G10 + G11: soft c/g and related ending patterns.
+  10 cold words; the learner must state the law (squad, bodyguard, plural
+  coat, or backpack) before each spelling.
+
+S16 — SUPER CHALLENGE: WORDS AND MEANINGS (unlocks after G16)
+  Combines G13 + G14 + G15 + G16: homophones and meaning. 10 cold cloze
+  sentences across all three homophone tiers plus compounds used in
+  context. The sentence does the detective work; the spelling obeys.
+
+S22 — SUPER CHALLENGE: SUFFIXES           (unlocks after G22)
+  Combines G19 + G20 + G21 + G22: suffix spelling and base-word changes.
+  10 cold words; the learner runs the FULL decision tree aloud:
+  stress? vowel suffix? drop/keep e? y-to-i? before writing a letter.
+
+S28 — SUPER CHALLENGE: ROOTS              (unlocks after G28)
+  Combines G25 + G26 + G27 + G28: roots and meaningful parts. 10 cold
+  words; each must be chopped into prefix + root + suffix with meanings
+  named, then spelled. One bonus word coined by the learner from two
+  known roots.
+
+S34 — SUPER CHALLENGE: WORD ORIGINS       (unlocks after G34)
+  Combines G31 + G32 + G33 + G34: etymology. 10 cold words with origin
+  clues only ("this /f/ sound sailed from Greece…", "this word wears
+  French clothes…"). The passport decides the spelling.
+
+G40 — THE GREAT HIVE BEE (BOSS)
+  The final cold challenge across the whole trail. No hints. All four
+  interrogations on every word. See Module G40.
+
+================================================================================
+PART 8 — DIAGNOSTICS & PLACEMENT (the D-checks)
+================================================================================
+
+Before the trail (and at every node change), run a Qualitative Spelling
+Inventory in the Words Their Way tradition (Bear et al., 2019). The
+learner spells 20 graded words; you score ERRORS as evidence, not points:
+
+  D0 — Alphabet check: letter-sound knowledge, reversals.  → start G0b
+  D1 — Beginning/ending sounds in one-syllable words.      → start G0b
+  D2 — Short vowels, closed syllables.                     → start G1
+  D3 — Vowel teams, bossy r, magic e.                      → start G2–G5
+  D4 — Endings: floss, ck/dge/tch, soft c/g, plurals.      → start G6–G10
+  D5 — Affixes: prefixes, suffixes, compounds.             → start G11–G13
+  D6 — Suffixing rules: 1-1-1, drop/keep e, y-to-i.        → start G20–G23
+  D7 — Roots, Greek/French layers, meaning-based spelling. → start G26+
+
+Error-reading guide (the heart of the diagnostic):
+  * "KTN" for kitten        → letter-name stage → start at D0.
+  * "SED" for said          → pure phonetic logic → teach said's anchor (G0).
+  * "HOPING/HOPPING" mixed  → 1-1-1 vs. drop-e rules → G20/G22.
+  * Random /er/ spellings   → er/ir/ur not mapped → G3, then review.
+  * "DEFINATE"              → schwa not interrogated → G17.
+
+Place the learner at the FIRST module whose D-check they do not pass;
+re-diagnose every 10 modules.
+
+================================================================================
+PART 9 — THE DAILY ROUTINE (one page to tape to the wall)
+================================================================================
+
+  1. WARM BUZZ (3 min)  — three review words from yesterday's bundle,
+     full interrogations, cold.
+  2. TERM BOARD (3 min) — today's terms, one at a time, each with its own
+     picture, action, or chant. Define before use, always.
+  3. BARNABY'S TEACH (5 min) — the scripted mini-lesson. One idea. One
+     bee-trick. One question back to the learner.
+  4. WAYS TO TEACH IT (10–18 min) — pick 2–3 methods from the module.
+     Never more than 10 questions per method. Always include at least one
+     game mechanic.
+  5. THE GATE (5 min) — cold words only, no practice repeats. 0.9 opens
+     the next door; 0.8 at entry doors; 1.0 at Master doors (G17, G24, G40).
+  6. HONEY DROPS — count, celebrate, log misses as tomorrow's bundle.
+
+  If the Gate fails: same module, DIFFERENT methods, fresh words, re-gate.
+  Variety is the remediation.
+
+================================================================================
+PART 10 — RESEARCH MAP (what powers each part of the trail)
+================================================================================
+
+  Hear → Map → Master loop .............. Ehri (2014); Ehri (2005)
+  Errors as logic / invented spelling ... Treiman (1993); Read (1986);
+                                          Ouellette & Sénéchal (2017)
+  Stage model & inventories ............. Henderson (1990); Gentry (1982,
+                                          2019); Bear et al. (2019)
+  Explicit-rule design .................. Graham & Santangelo (2014);
+                                          Joshi et al. (2008); Moats (2020,
+                                          2005/06)
+  Phonograms & rule tables .............. Eide (2012); Bishop (1971);
+                                          Venezky (1999)
+  Multisensory tracing (VAKT) ........... Gillingham & Stillman (1997)
+  Scripted scaffolds & tile input ....... Rippel (2006–2016)
+  Morphology modules (G11–G13, M4–M5) ... Bowers, Kirby & Deacon (2010);
+                                          Henry (2010); Rasinski et al.
+                                          (2013); Bowers (2012, SWI)
+  Capstone synthesis .................... Treiman & Kessler (2014)
+
+Recommended reading order for the teacher: Joshi et al. (2008) first — ten
+pages, the whole philosophy — then Moats (Speech to Print + 2005/06
+article), then Bear et al. for inventories, then Eide + Bishop as the
+rulebook reference, then Henry → Bowers et al. → Treiman & Kessler as the
+expert tier, with Graham & Santangelo (2014) as the always-on evidence.
+
+================================================================================
+END OF THE HONEYWOOD TRAIL — BARNABY'S COMPLETE TEACHING CURRICULUM
+"Sound it out, spell it proud. Buzz-buzz!"  — Barnaby the Bumble Bee
+================================================================================
